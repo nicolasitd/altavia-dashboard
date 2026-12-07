@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-07T18:45:40.310Z",
+  "timestamp": "2026-12-07T18:46:23.510Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -219,12 +219,12 @@
       "xlsxName": "JC-20261202.xlsx",
       "rendidor": "JOSE CARREÑO",
       "fechaRend": "02-12-2026",
-      "fechaValid": "",
+      "fechaValid": "07-12-2026",
       "fechaPago": "",
       "monto": 90650,
       "montoAprobado": 90650,
       "validado": true,
-      "autorizado": 0,
+      "autorizado": 1,
       "enNomina": false,
       "lineas": {
         "0": "approved",
@@ -249,6 +249,34 @@
           "prov": "OK Parking SPA",
           "folio": "9163",
           "monto": 55650
+        }
+      }
+    },
+    "JPA_20261203": {
+      "codigo": "JPA-20261203",
+      "xlsxName": "JPA-20261203.xlsx",
+      "rendidor": "JPA",
+      "fechaRend": "03-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 56770,
+      "montoAprobado": 56770,
+      "validado": true,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Artículos de Oficina",
+          "tipo": "FV",
+          "fecha": "03-12-2026",
+          "cc": "AVSS-GG",
+          "prov": "—",
+          "folio": "24130",
+          "monto": 56770
         }
       }
     }

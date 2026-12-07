@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-03T18:22:48.057Z",
+  "timestamp": "2026-12-07T18:31:39.621Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -53,7 +53,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "17-11-2026",
           "cc": "AVSS-Cen25",
@@ -62,7 +62,7 @@
           "monto": 20900
         },
         "1": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "24-11-2026",
           "cc": "AVSS-Cen25",
@@ -71,7 +71,7 @@
           "monto": 21000
         },
         "2": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "19-11-2026",
           "cc": "AVSS-Cen25",
@@ -80,7 +80,7 @@
           "monto": 23763
         },
         "3": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "19-11-2026",
           "cc": "AVSS-Cen25",
@@ -89,7 +89,7 @@
           "monto": 2600
         },
         "4": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "23-11-2026",
           "cc": "AVSS-Cen25",
@@ -98,7 +98,7 @@
           "monto": 20000
         },
         "5": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "23-11-2026",
           "cc": "AVSS-Cen25",
@@ -107,7 +107,7 @@
           "monto": 4500
         },
         "6": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "26-11-2026",
           "cc": "AVSS-Cen25",
@@ -116,7 +116,7 @@
           "monto": 2600
         },
         "7": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "26-11-2026",
           "cc": "AVSS-Cen25",
@@ -125,7 +125,7 @@
           "monto": 23708
         },
         "8": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "FV",
           "fecha": "30-11-2026",
           "cc": "AVSS-Cen25",
@@ -134,7 +134,7 @@
           "monto": 57631
         },
         "9": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "30-11-2026",
           "cc": "AVSS-Cen25",
@@ -143,7 +143,7 @@
           "monto": 20000
         },
         "10": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "30-11-2026",
           "cc": "AVSS-Cen25",
@@ -152,7 +152,7 @@
           "monto": 5490
         },
         "11": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "27-10-2026",
           "cc": "AVSS-Cen25",
@@ -161,7 +161,7 @@
           "monto": 15000
         },
         "12": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "17-11-2026",
           "cc": "AVSS-Cen25",
@@ -170,7 +170,7 @@
           "monto": 50000
         },
         "13": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "19-11-2026",
           "cc": "AVSS-Cen25",
@@ -179,7 +179,7 @@
           "monto": 50000
         },
         "14": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "23-11-2026",
           "cc": "AVSS-Cen25",
@@ -188,7 +188,7 @@
           "monto": 60000
         },
         "15": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "24-11-2026",
           "cc": "AVSS-Cen25",
@@ -197,7 +197,7 @@
           "monto": 15000
         },
         "16": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "26-11-2026",
           "cc": "AVSS-Cen25",
@@ -206,7 +206,7 @@
           "monto": 60000
         },
         "17": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "30-11-2026",
           "cc": "AVSS-Cen25",
@@ -235,7 +235,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "MantenciÃ³n oficinas",
+          "desc": "MantenciÃÂ³n oficinas",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-GG",
@@ -244,7 +244,7 @@
           "monto": 10706
         },
         "1": {
-          "desc": "MantenciÃ³n Camioneta",
+          "desc": "MantenciÃÂ³n Camioneta",
           "tipo": "FV",
           "fecha": "01-12-2026",
           "cc": "AVSS-GG",
@@ -285,7 +285,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "26-11-2026",
           "cc": "AVSS-LB24",
@@ -294,7 +294,7 @@
           "monto": 22000
         },
         "1": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "26-11-2026",
           "cc": "AVSS-LB24",
@@ -375,7 +375,7 @@
           "monto": 80000
         },
         "10": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "03-12-2026",
           "cc": "AVSS-LB24",
@@ -384,7 +384,7 @@
           "monto": 35000
         },
         "11": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "30-11-2026",
           "cc": "AVSS-LB24",
@@ -393,7 +393,7 @@
           "monto": 40000
         },
         "12": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-LB24",
@@ -402,7 +402,7 @@
           "monto": 20900
         },
         "13": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-LB24",
@@ -433,7 +433,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "30-11-2026",
           "cc": "AVSS-LB24",
@@ -442,7 +442,7 @@
           "monto": 10500
         },
         "1": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "30-11-2026",
           "cc": "AVSS-LB24",
@@ -451,7 +451,7 @@
           "monto": 18600
         },
         "2": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "03-12-2026",
           "cc": "AVSS-LB24",
@@ -460,7 +460,7 @@
           "monto": 13000
         },
         "3": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "26-11-2026",
           "cc": "AVSS-LB24",
@@ -533,7 +533,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "24-11-2026",
           "cc": "AVSS-PSG",
@@ -560,7 +560,7 @@
           "monto": 2850
         },
         "3": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-PSG",
@@ -596,7 +596,7 @@
           "monto": 28440
         },
         "7": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "26-11-2026",
           "cc": "AVSS-PSG",
@@ -605,7 +605,7 @@
           "monto": 10000
         },
         "8": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "26-11-2026",
           "cc": "AVSS-PSG",
@@ -650,7 +650,7 @@
           "monto": 44128
         },
         "13": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "30-11-2026",
           "cc": "AVSS-PSG",
@@ -686,7 +686,7 @@
           "monto": 120000
         },
         "17": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-PSG",
@@ -1036,5 +1036,12 @@
       "total": 1754304
     }
   ],
-  "eliminadas_ids": []
+  "eliminadas_ids": [
+    "CRG_20261130",
+    "JA_20261201",
+    "LR_20261201",
+    "NP_20261130",
+    "NT_20261126",
+    "PF_20261201"
+  ]
 }

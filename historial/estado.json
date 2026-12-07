@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-07T18:53:22.016Z",
+  "timestamp": "2026-12-07T18:53:36.697Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -316,7 +316,7 @@
       "fechaValid": "",
       "fechaPago": "",
       "monto": 1155204,
-      "montoAprobado": 397494,
+      "montoAprobado": 422284,
       "validado": false,
       "autorizado": 0,
       "enNomina": false,
@@ -332,7 +332,8 @@
         "8": "approved",
         "9": "approved",
         "10": "approved",
-        "11": "rejected"
+        "11": "rejected",
+        "12": "approved"
       },
       "motivos": {
         "1": "Neto $92.000 Total $109.480",

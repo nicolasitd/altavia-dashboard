@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-07T18:57:54.042Z",
+  "timestamp": "2026-12-07T18:58:11.573Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -345,13 +345,15 @@
         "21": "approved",
         "22": "approved",
         "23": "approved",
-        "24": "approved"
+        "24": "approved",
+        "25": "rejected"
       },
       "motivos": {
         "1": "Neto $92.000 Total $109.480",
         "2": "Total $1.350",
         "11": "Total $9.000",
-        "20": "Totla $850"
+        "20": "Totla $850",
+        "25": "Total: $112.890"
       },
       "lineasDatos": {
         "0": {

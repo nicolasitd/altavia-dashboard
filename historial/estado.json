@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-07T18:42:21.276Z",
+  "timestamp": "2026-12-07T18:42:26.048Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -23,12 +23,12 @@
       "xlsxName": "CN-20261201.xlsx",
       "rendidor": "Claudio Navarro",
       "fechaRend": "01-12-2026",
-      "fechaValid": "",
+      "fechaValid": "07-12-2026",
       "fechaPago": "",
       "monto": 384237,
       "montoAprobado": 384237,
-      "validado": false,
-      "autorizado": 0,
+      "validado": true,
+      "autorizado": 1,
       "enNomina": false,
       "lineas": {
         "0": "approved",

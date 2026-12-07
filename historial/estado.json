@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-07T18:47:51.843Z",
+  "timestamp": "2026-12-07T18:48:52.703Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -285,12 +285,12 @@
       "xlsxName": "JPA-20261204.xlsx",
       "rendidor": "JUAN PABLO AUAD",
       "fechaRend": "04-12-2026",
-      "fechaValid": "",
+      "fechaValid": "07-12-2026",
       "fechaPago": "",
       "monto": 22389,
       "montoAprobado": 22389,
       "validado": true,
-      "autorizado": 0,
+      "autorizado": 1,
       "enNomina": false,
       "lineas": {
         "0": "approved"
@@ -305,6 +305,277 @@
           "prov": "Boletas Varias",
           "folio": "xxx",
           "monto": 22389
+        }
+      }
+    },
+    "LS_20261111": {
+      "codigo": "LS-20261111",
+      "xlsxName": "LS-20261111.xlsx",
+      "rendidor": "Laura Segura Benussi",
+      "fechaRend": "11-11-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 1155204,
+      "montoAprobado": 17650,
+      "validado": false,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "03-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 17650
+        },
+        "1": {
+          "desc": "Ropa, Elementos de Seguridad RRHH",
+          "tipo": "BL",
+          "fecha": "04-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 92000
+        },
+        "2": {
+          "desc": "Estacionamiento",
+          "tipo": "BL",
+          "fecha": "11-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 1134
+        },
+        "3": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "11-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Sodimac SA",
+          "folio": "150516729",
+          "monto": 83649
+        },
+        "4": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "19-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 10800
+        },
+        "5": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "13-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Comercial Mundo Transfer",
+          "folio": "1228724",
+          "monto": 64947
+        },
+        "6": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "13-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Sodimas SA",
+          "folio": "150862514",
+          "monto": 25971
+        },
+        "7": {
+          "desc": "Encomiendas, fletes, correo",
+          "tipo": "FV",
+          "fecha": "12-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Starken SPA",
+          "folio": "13758757",
+          "monto": 39550
+        },
+        "8": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "23-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Ferrecert",
+          "folio": "3156",
+          "monto": 141967
+        },
+        "9": {
+          "desc": "Movilización",
+          "tipo": "BL",
+          "fecha": "01-12-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 5960
+        },
+        "10": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "30-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 7000
+        },
+        "11": {
+          "desc": "Combustible",
+          "tipo": "FV",
+          "fecha": "26-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Aramco",
+          "folio": "306798",
+          "monto": 10710
+        },
+        "12": {
+          "desc": "Ropa, Elementos de Seguridad RRHH",
+          "tipo": "FV",
+          "fecha": "26-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Easy Retail SA",
+          "folio": "39393114",
+          "monto": 24790
+        },
+        "13": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "04-09-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Casa del Perno",
+          "folio": "145427",
+          "monto": 35938
+        },
+        "14": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "26-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 9200
+        },
+        "15": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "13-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Cristian Broudissond",
+          "folio": "63967",
+          "monto": 5700
+        },
+        "16": {
+          "desc": "Ropa, Elementos de Seguridad RRHH",
+          "tipo": "FV",
+          "fecha": "13-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Emetra",
+          "folio": "145933",
+          "monto": 11800
+        },
+        "17": {
+          "desc": "Encomiendas, fletes, correo",
+          "tipo": "FV",
+          "fecha": "12-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Transportes Barrios",
+          "folio": "663327",
+          "monto": 30400
+        },
+        "18": {
+          "desc": "Equipamiento Camioneta",
+          "tipo": "FV",
+          "fecha": "22-10-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Implementos",
+          "folio": "6998259",
+          "monto": 17380
+        },
+        "19": {
+          "desc": "Combustible",
+          "tipo": "BL",
+          "fecha": "02-12-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 35000
+        },
+        "20": {
+          "desc": "Estacionamiento",
+          "tipo": "BL",
+          "fecha": "12-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 714
+        },
+        "21": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "02-12-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 7500
+        },
+        "22": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "12-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Lapiz Lopez",
+          "folio": "3085921",
+          "monto": 4490
+        },
+        "23": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "30-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Dina Bayer",
+          "folio": "1916",
+          "monto": 35700
+        },
+        "24": {
+          "desc": "Equipamiento Camioneta",
+          "tipo": "FV",
+          "fecha": "30-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Parabrisas Cristales Spa",
+          "folio": "522",
+          "monto": 160000
+        },
+        "25": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "25-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Easy Retail SA",
+          "folio": "39601485",
+          "monto": 134339
+        },
+        "26": {
+          "desc": "Artículos de Oficina",
+          "tipo": "FV",
+          "fecha": "27-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "Libreria Nacional Artel",
+          "folio": "1259799",
+          "monto": 9860
+        },
+        "27": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "27-11-2026",
+          "cc": "AVSS-RT26",
+          "prov": "IGECOM",
+          "folio": "6668",
+          "monto": 131055
         }
       }
     }

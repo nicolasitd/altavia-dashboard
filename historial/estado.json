@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-09T19:39:23.560Z",
+  "timestamp": "2026-12-09T19:40:14.028Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1079,6 +1079,61 @@
           "prov": "Boletas Varias",
           "folio": "xxx",
           "monto": 35000
+        }
+      }
+    },
+    "J_Garrido_20261208": {
+      "codigo": "J.Garrido-20261208",
+      "xlsxName": "J.Garrido-20261208.xlsx",
+      "rendidor": "Jocelyne Garrido",
+      "fechaRend": "08-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 197530,
+      "montoAprobado": 16000,
+      "validado": false,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Gastos Notariales",
+          "tipo": "BL",
+          "fecha": "01-12-2026",
+          "cc": "AVSS-TeckQB",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 16000
+        },
+        "1": {
+          "desc": "Bienestar",
+          "tipo": "BL",
+          "fecha": "08-12-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 48740
+        },
+        "2": {
+          "desc": "Bienestar",
+          "tipo": "BL",
+          "fecha": "08-12-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 87490
+        },
+        "3": {
+          "desc": "Bienestar",
+          "tipo": "BL",
+          "fecha": "04-12-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 45300
         }
       }
     }

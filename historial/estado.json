@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-09T19:33:31.413Z",
+  "timestamp": "2026-12-09T19:34:38.017Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -833,6 +833,160 @@
           "prov": "Boletas Varias",
           "folio": "xxx",
           "monto": 10000
+        }
+      }
+    },
+    "PF_20261208": {
+      "codigo": "PF-20261208",
+      "xlsxName": "PF-20261208.xlsx",
+      "rendidor": "Pedro Fariña",
+      "fechaRend": "08-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 678734,
+      "montoAprobado": 4800,
+      "validado": false,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "30-11-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 4800
+        },
+        "1": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "01-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "2": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "01-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "3": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "01-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 6700
+        },
+        "4": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "02-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Aguas Antofagasta S.A",
+          "folio": "1496967",
+          "monto": 221985
+        },
+        "5": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "03-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "6": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "03-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "7": {
+          "desc": "Artículos de Oficina",
+          "tipo": "BL",
+          "fecha": "03-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 900
+        },
+        "8": {
+          "desc": "Estacionamiento",
+          "tipo": "BL",
+          "fecha": "03-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 750
+        },
+        "9": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "03-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Easy Retail S.A.",
+          "folio": "39214321",
+          "monto": 34240
+        },
+        "10": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "03-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Cencosud Retail S.A.",
+          "folio": "28436709",
+          "monto": 23700
+        },
+        "11": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "03-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Wurth Chile Ltda",
+          "folio": "2518843",
+          "monto": 33201
+        },
+        "12": {
+          "desc": "Lavado de Ropa",
+          "tipo": "BL",
+          "fecha": "03-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 17000
+        },
+        "13": {
+          "desc": "Movilización",
+          "tipo": "BL",
+          "fecha": "04-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 100000
+        },
+        "14": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "04-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Aguas Antofagasta S.A",
+          "folio": "1497523",
+          "monto": 222058
         }
       }
     }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-09T19:42:32.278Z",
+  "timestamp": "2026-12-09T19:43:00.758Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1145,12 +1145,12 @@
       "xlsxName": "NT-20261209.xlsx",
       "rendidor": "Nicolás Torres",
       "fechaRend": "09-12-2026",
-      "fechaValid": "",
+      "fechaValid": "09-12-2026",
       "fechaPago": "",
       "monto": 987794,
       "montoAprobado": 987794,
       "validado": true,
-      "autorizado": 0,
+      "autorizado": 1,
       "enNomina": false,
       "lineas": {
         "0": "approved"
@@ -1165,6 +1165,34 @@
           "prov": "—",
           "folio": "202611209",
           "monto": 987794
+        }
+      }
+    },
+    "JPA_20261209": {
+      "codigo": "JPA-20261209",
+      "xlsxName": "JPA-20261209.xlsx",
+      "rendidor": "JUAN PABLO AUAD",
+      "fechaRend": "09-12-2026",
+      "fechaValid": "09-12-2026",
+      "fechaPago": "",
+      "monto": 20480,
+      "montoAprobado": 20480,
+      "validado": true,
+      "autorizado": 1,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Servicios Informáticos",
+          "tipo": "BL",
+          "fecha": "09-12-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 20480
         }
       }
     }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-09T19:44:36.734Z",
+  "timestamp": "2026-12-10T15:28:46.460Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -24,12 +24,12 @@
       "rendidor": "Claudio Navarro",
       "fechaRend": "01-12-2026",
       "fechaValid": "07-12-2026",
-      "fechaPago": "",
+      "fechaPago": "10-12-2026",
       "monto": 384237,
       "montoAprobado": 384237,
       "validado": true,
       "autorizado": 1,
-      "enNomina": false,
+      "enNomina": true,
       "lineas": {
         "0": "approved",
         "1": "approved",
@@ -48,7 +48,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-Spence22",
@@ -57,7 +57,7 @@
           "monto": 44100
         },
         "1": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-Spence22",
@@ -66,7 +66,7 @@
           "monto": 57740
         },
         "2": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-Spence22",
@@ -75,7 +75,7 @@
           "monto": 53450
         },
         "3": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-Spence22",
@@ -84,7 +84,7 @@
           "monto": 20000
         },
         "4": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "27-11-2026",
           "cc": "AVSS-Spence22",
@@ -93,7 +93,7 @@
           "monto": 19947
         },
         "5": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -102,7 +102,7 @@
           "monto": 26250
         },
         "6": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -111,7 +111,7 @@
           "monto": 26250
         },
         "7": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -120,7 +120,7 @@
           "monto": 26250
         },
         "8": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -129,7 +129,7 @@
           "monto": 26250
         },
         "9": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -138,7 +138,7 @@
           "monto": 21000
         },
         "10": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -147,7 +147,7 @@
           "monto": 21000
         },
         "11": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -156,7 +156,7 @@
           "monto": 21000
         },
         "12": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -172,12 +172,12 @@
       "rendidor": "Felipe Díaz",
       "fechaRend": "01-12-2026",
       "fechaValid": "07-12-2026",
-      "fechaPago": "",
+      "fechaPago": "10-12-2026",
       "monto": 31008,
       "montoAprobado": 31008,
       "validado": true,
       "autorizado": 1,
-      "enNomina": false,
+      "enNomina": true,
       "lineas": {
         "0": "approved",
         "1": "approved",
@@ -186,7 +186,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "24-11-2026",
           "cc": "AVSS-CMLP22",
@@ -195,7 +195,7 @@
           "monto": 10000
         },
         "1": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-CMLP22",
@@ -204,7 +204,7 @@
           "monto": 16509
         },
         "2": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-CMLP22",
@@ -220,12 +220,12 @@
       "rendidor": "JOSE CARREÑO",
       "fechaRend": "02-12-2026",
       "fechaValid": "07-12-2026",
-      "fechaPago": "",
+      "fechaPago": "10-12-2026",
       "monto": 90650,
       "montoAprobado": 90650,
       "validado": true,
       "autorizado": 1,
-      "enNomina": false,
+      "enNomina": true,
       "lineas": {
         "0": "approved",
         "1": "approved"
@@ -258,23 +258,23 @@
       "rendidor": "JPA",
       "fechaRend": "03-12-2026",
       "fechaValid": "07-12-2026",
-      "fechaPago": "",
+      "fechaPago": "10-12-2026",
       "monto": 56770,
       "montoAprobado": 56770,
       "validado": true,
       "autorizado": 1,
-      "enNomina": false,
+      "enNomina": true,
       "lineas": {
         "0": "approved"
       },
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "ArtÃ­culos de Oficina",
+          "desc": "ArtÃÂ­culos de Oficina",
           "tipo": "FV",
           "fecha": "03-12-2026",
           "cc": "AVSS-GG",
-          "prov": "â",
+          "prov": "Ã¢ÂÂ",
           "folio": "24130",
           "monto": 56770
         }
@@ -286,19 +286,19 @@
       "rendidor": "JUAN PABLO AUAD",
       "fechaRend": "04-12-2026",
       "fechaValid": "07-12-2026",
-      "fechaPago": "",
+      "fechaPago": "10-12-2026",
       "monto": 22389,
       "montoAprobado": 22389,
       "validado": true,
       "autorizado": 1,
-      "enNomina": false,
+      "enNomina": true,
       "lineas": {
         "0": "approved"
       },
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "04-12-2026",
           "cc": "AVSS-GG",
@@ -314,12 +314,12 @@
       "rendidor": "Laura Segura Benussi",
       "fechaRend": "11-11-2026",
       "fechaValid": "07-12-2026",
-      "fechaPago": "",
+      "fechaPago": "10-12-2026",
       "monto": 1155204,
       "montoAprobado": 916307,
       "validado": true,
       "autorizado": 1,
-      "enNomina": false,
+      "enNomina": true,
       "lineas": {
         "0": "approved",
         "1": "rejected",
@@ -359,7 +359,7 @@
       },
       "lineasDatos": {
         "0": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "03-11-2026",
           "cc": "AVSS-RT26",
@@ -395,7 +395,7 @@
           "monto": 83649
         },
         "4": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "19-11-2026",
           "cc": "AVSS-RT26",
@@ -440,7 +440,7 @@
           "monto": 141967
         },
         "9": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-RT26",
@@ -449,7 +449,7 @@
           "monto": 5960
         },
         "10": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "30-11-2026",
           "cc": "AVSS-RT26",
@@ -485,7 +485,7 @@
           "monto": 35938
         },
         "14": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "26-11-2026",
           "cc": "AVSS-RT26",
@@ -548,7 +548,7 @@
           "monto": 714
         },
         "21": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "02-12-2026",
           "cc": "AVSS-RT26",
@@ -593,7 +593,7 @@
           "monto": 134339
         },
         "26": {
-          "desc": "ArtÃ­culos de Oficina",
+          "desc": "ArtÃÂ­culos de Oficina",
           "tipo": "FV",
           "fecha": "27-11-2026",
           "cc": "AVSS-RT26",
@@ -618,12 +618,12 @@
       "rendidor": "Roberto Contreras",
       "fechaRend": "02-12-2026",
       "fechaValid": "07-12-2026",
-      "fechaPago": "",
+      "fechaPago": "10-12-2026",
       "monto": 59018,
       "montoAprobado": 39240,
       "validado": true,
       "autorizado": 1,
-      "enNomina": false,
+      "enNomina": true,
       "lineas": {
         "0": "approved",
         "1": "approved",
@@ -637,7 +637,7 @@
       },
       "lineasDatos": {
         "0": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-TeckCDA25",
@@ -646,7 +646,7 @@
           "monto": 3890
         },
         "1": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-TeckCDA25",
@@ -655,7 +655,7 @@
           "monto": 19360
         },
         "2": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "28-11-2026",
           "cc": "AVSS-TeckCDA25",
@@ -664,7 +664,7 @@
           "monto": 19778
         },
         "3": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "28-12-2026",
           "cc": "AVSS-TeckCDA25",
@@ -673,7 +673,7 @@
           "monto": 9400
         },
         "4": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-TeckCDA25",
@@ -698,12 +698,12 @@
       "rendidor": "Roberto Contreras",
       "fechaRend": "07-12-2026",
       "fechaValid": "07-12-2026",
-      "fechaPago": "",
+      "fechaPago": "10-12-2026",
       "monto": 34714,
       "montoAprobado": 34714,
       "validado": true,
       "autorizado": 1,
-      "enNomina": false,
+      "enNomina": true,
       "lineas": {
         "0": "approved",
         "1": "approved"
@@ -711,7 +711,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "26-11-2026",
           "cc": "AVSS-TeckCDA25",
@@ -720,7 +720,7 @@
           "monto": 6480
         },
         "1": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "03-12-2026",
           "cc": "AVSS-TeckCDA25",
@@ -750,7 +750,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "07-12-2026",
           "cc": "AVSS-Spence22",
@@ -759,7 +759,7 @@
           "monto": 4990
         },
         "1": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "07-12-2026",
           "cc": "AVSS-Spence22",
@@ -768,7 +768,7 @@
           "monto": 6950
         },
         "2": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "07-12-2026",
           "cc": "AVSS-Spence22",
@@ -784,12 +784,12 @@
       "rendidor": "Ninivel Pereira",
       "fechaRend": "08-12-2026",
       "fechaValid": "09-12-2026",
-      "fechaPago": "",
+      "fechaPago": "10-12-2026",
       "monto": 52600,
       "montoAprobado": 52600,
       "validado": true,
       "autorizado": 1,
-      "enNomina": false,
+      "enNomina": true,
       "lineas": {
         "0": "approved",
         "1": "approved",
@@ -799,7 +799,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-LB24",
@@ -808,7 +808,7 @@
           "monto": 11000
         },
         "1": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-LB24",
@@ -817,7 +817,7 @@
           "monto": 18600
         },
         "2": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "10-12-2026",
           "cc": "AVSS-LB24",
@@ -826,7 +826,7 @@
           "monto": 13000
         },
         "3": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "03-12-2026",
           "cc": "AVSS-LB24",
@@ -842,12 +842,12 @@
       "rendidor": "Pedro Fariña",
       "fechaRend": "08-12-2026",
       "fechaValid": "09-12-2026",
-      "fechaPago": "",
+      "fechaPago": "10-12-2026",
       "monto": 678734,
       "montoAprobado": 678734,
       "validado": true,
       "autorizado": 1,
-      "enNomina": false,
+      "enNomina": true,
       "lineas": {
         "0": "approved",
         "1": "approved",
@@ -868,7 +868,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "Alimentación",
+          "desc": "AlimentaciÃ³n",
           "tipo": "BL",
           "fecha": "30-11-2026",
           "cc": "AVSS-PSG",
@@ -895,7 +895,7 @@
           "monto": 3350
         },
         "3": {
-          "desc": "Alimentación",
+          "desc": "AlimentaciÃ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-PSG",
@@ -931,7 +931,7 @@
           "monto": 3350
         },
         "7": {
-          "desc": "Artículos de Oficina",
+          "desc": "ArtÃ­culos de Oficina",
           "tipo": "BL",
           "fecha": "03-12-2026",
           "cc": "AVSS-PSG",
@@ -985,7 +985,7 @@
           "monto": 17000
         },
         "13": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "04-12-2026",
           "cc": "AVSS-PSG",
@@ -1010,12 +1010,12 @@
       "rendidor": "Luis Rojo",
       "fechaRend": "08-12-2026",
       "fechaValid": "09-12-2026",
-      "fechaPago": "",
+      "fechaPago": "10-12-2026",
       "monto": 242700,
       "montoAprobado": 242700,
       "validado": true,
       "autorizado": 1,
-      "enNomina": false,
+      "enNomina": true,
       "lineas": {
         "0": "approved",
         "1": "approved",
@@ -1027,7 +1027,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-LB24",
@@ -1036,7 +1036,7 @@
           "monto": 31500
         },
         "1": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-LB24",
@@ -1045,7 +1045,7 @@
           "monto": 23100
         },
         "2": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-LB24",
@@ -1063,7 +1063,7 @@
           "monto": 90000
         },
         "4": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "11-12-2026",
           "cc": "AVSS-LB24",
@@ -1072,7 +1072,7 @@
           "monto": 40000
         },
         "5": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-LB24",
@@ -1088,12 +1088,12 @@
       "rendidor": "Jocelyne Garrido",
       "fechaRend": "08-12-2026",
       "fechaValid": "09-12-2026",
-      "fechaPago": "",
+      "fechaPago": "10-12-2026",
       "monto": 197530,
       "montoAprobado": 197530,
       "validado": true,
       "autorizado": 1,
-      "enNomina": false,
+      "enNomina": true,
       "lineas": {
         "0": "approved",
         "1": "approved",
@@ -1146,12 +1146,12 @@
       "rendidor": "Nicolás Torres",
       "fechaRend": "09-12-2026",
       "fechaValid": "09-12-2026",
-      "fechaPago": "",
+      "fechaPago": "10-12-2026",
       "monto": 987794,
       "montoAprobado": 987794,
       "validado": true,
       "autorizado": 1,
-      "enNomina": false,
+      "enNomina": true,
       "lineas": {
         "0": "approved"
       },
@@ -1162,7 +1162,7 @@
           "tipo": "FE",
           "fecha": "09-12-2026",
           "cc": "AV3S-Gcomer",
-          "prov": "—",
+          "prov": "â",
           "folio": "202611209",
           "monto": 987794
         }
@@ -1174,19 +1174,19 @@
       "rendidor": "JUAN PABLO AUAD",
       "fechaRend": "09-12-2026",
       "fechaValid": "09-12-2026",
-      "fechaPago": "",
+      "fechaPago": "10-12-2026",
       "monto": 20480,
       "montoAprobado": 20480,
       "validado": true,
       "autorizado": 1,
-      "enNomina": false,
+      "enNomina": true,
       "lineas": {
         "0": "approved"
       },
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "Servicios Informáticos",
+          "desc": "Servicios InformÃ¡ticos",
           "tipo": "BL",
           "fecha": "09-12-2026",
           "cc": "AVSS-GG",
@@ -1202,12 +1202,12 @@
       "rendidor": "Claudio Navarro",
       "fechaRend": "08-12-2026",
       "fechaValid": "09-12-2026",
-      "fechaPago": "",
+      "fechaPago": "10-12-2026",
       "monto": 477459,
       "montoAprobado": 477459,
       "validado": true,
       "autorizado": 1,
-      "enNomina": false,
+      "enNomina": true,
       "lineas": {
         "0": "approved",
         "1": "approved",
@@ -1236,7 +1236,7 @@
           "monto": 180001
         },
         "1": {
-          "desc": "Artículos de Oficina",
+          "desc": "ArtÃ­culos de Oficina",
           "tipo": "BL",
           "fecha": "04-12-2026",
           "cc": "AVSS-Spence22",
@@ -1245,7 +1245,7 @@
           "monto": 29336
         },
         "2": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "07-12-2026",
           "cc": "AVSS-Spence22",
@@ -1254,7 +1254,7 @@
           "monto": 27300
         },
         "3": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "03-12-2026",
           "cc": "AVSS-Spence22",
@@ -1263,7 +1263,7 @@
           "monto": 22322
         },
         "4": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "07-12-2026",
           "cc": "AVSS-Spence22",
@@ -1272,7 +1272,7 @@
           "monto": 20000
         },
         "5": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1281,7 +1281,7 @@
           "monto": 21000
         },
         "6": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1290,7 +1290,7 @@
           "monto": 21000
         },
         "7": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1299,7 +1299,7 @@
           "monto": 21000
         },
         "8": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1308,7 +1308,7 @@
           "monto": 21000
         },
         "9": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1317,7 +1317,7 @@
           "monto": 26250
         },
         "10": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1326,7 +1326,7 @@
           "monto": 26250
         },
         "11": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1335,7 +1335,7 @@
           "monto": 26250
         },
         "12": {
-          "desc": "Movilización",
+          "desc": "MovilizaciÃ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1344,7 +1344,7 @@
           "monto": 26250
         },
         "13": {
-          "desc": "Alimentación",
+          "desc": "AlimentaciÃ³n",
           "tipo": "BL",
           "fecha": "03-12-2026",
           "cc": "AVSS-Spence22",
@@ -1692,6 +1692,27 @@
         "PF_20261201"
       ],
       "total": 1754304
+    },
+    {
+      "fecha": "10-12-2026",
+      "ids": [
+        "CN_20261201",
+        "FD_20261201",
+        "JC_20261202",
+        "JPA_20261203",
+        "JPA_20261204",
+        "LS_20261111",
+        "RC_20261202",
+        "RC_20261207",
+        "NP_20261208",
+        "PF_20261208",
+        "LR_20261208",
+        "J_Garrido_20261208",
+        "NT_20261209",
+        "JPA_20261209",
+        "CN_20261208"
+      ],
+      "total": 4232612
     }
   ],
   "eliminadas_ids": []

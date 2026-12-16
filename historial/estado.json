@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-16T02:26:24.823Z",
+  "timestamp": "2026-12-16T02:26:46.919Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1170,9 +1170,12 @@
         "4": "approved",
         "5": "approved",
         "6": "approved",
-        "7": "approved"
+        "7": "approved",
+        "8": "rejected"
       },
-      "motivos": {},
+      "motivos": {
+        "8": "se descuentan 2.000 por propina"
+      },
       "lineasDatos": {
         "0": {
           "desc": "Alimentación",

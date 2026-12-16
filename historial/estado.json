@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-10T15:28:46.460Z",
+  "timestamp": "2026-12-16T01:30:20.451Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -48,7 +48,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-Spence22",
@@ -57,7 +57,7 @@
           "monto": 44100
         },
         "1": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-Spence22",
@@ -66,7 +66,7 @@
           "monto": 57740
         },
         "2": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-Spence22",
@@ -75,7 +75,7 @@
           "monto": 53450
         },
         "3": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-Spence22",
@@ -84,7 +84,7 @@
           "monto": 20000
         },
         "4": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "27-11-2026",
           "cc": "AVSS-Spence22",
@@ -93,7 +93,7 @@
           "monto": 19947
         },
         "5": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -102,7 +102,7 @@
           "monto": 26250
         },
         "6": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -111,7 +111,7 @@
           "monto": 26250
         },
         "7": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -120,7 +120,7 @@
           "monto": 26250
         },
         "8": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -129,7 +129,7 @@
           "monto": 26250
         },
         "9": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -138,7 +138,7 @@
           "monto": 21000
         },
         "10": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -147,7 +147,7 @@
           "monto": 21000
         },
         "11": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -156,7 +156,7 @@
           "monto": 21000
         },
         "12": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-Spence22",
@@ -186,7 +186,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "24-11-2026",
           "cc": "AVSS-CMLP22",
@@ -195,7 +195,7 @@
           "monto": 10000
         },
         "1": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-CMLP22",
@@ -204,7 +204,7 @@
           "monto": 16509
         },
         "2": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-CMLP22",
@@ -270,11 +270,11 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "ArtÃÂ­culos de Oficina",
+          "desc": "ArtÃÂÃÂ­culos de Oficina",
           "tipo": "FV",
           "fecha": "03-12-2026",
           "cc": "AVSS-GG",
-          "prov": "Ã¢ÂÂ",
+          "prov": "ÃÂ¢ÃÂÃÂ",
           "folio": "24130",
           "monto": 56770
         }
@@ -298,7 +298,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "04-12-2026",
           "cc": "AVSS-GG",
@@ -359,7 +359,7 @@
       },
       "lineasDatos": {
         "0": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "03-11-2026",
           "cc": "AVSS-RT26",
@@ -395,7 +395,7 @@
           "monto": 83649
         },
         "4": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "19-11-2026",
           "cc": "AVSS-RT26",
@@ -440,7 +440,7 @@
           "monto": 141967
         },
         "9": {
-          "desc": "MovilizaciÃÂ³n",
+          "desc": "MovilizaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-RT26",
@@ -449,7 +449,7 @@
           "monto": 5960
         },
         "10": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "30-11-2026",
           "cc": "AVSS-RT26",
@@ -485,7 +485,7 @@
           "monto": 35938
         },
         "14": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "26-11-2026",
           "cc": "AVSS-RT26",
@@ -548,7 +548,7 @@
           "monto": 714
         },
         "21": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "02-12-2026",
           "cc": "AVSS-RT26",
@@ -593,7 +593,7 @@
           "monto": 134339
         },
         "26": {
-          "desc": "ArtÃÂ­culos de Oficina",
+          "desc": "ArtÃÂÃÂ­culos de Oficina",
           "tipo": "FV",
           "fecha": "27-11-2026",
           "cc": "AVSS-RT26",
@@ -637,7 +637,7 @@
       },
       "lineasDatos": {
         "0": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-TeckCDA25",
@@ -646,7 +646,7 @@
           "monto": 3890
         },
         "1": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-TeckCDA25",
@@ -655,7 +655,7 @@
           "monto": 19360
         },
         "2": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "28-11-2026",
           "cc": "AVSS-TeckCDA25",
@@ -664,7 +664,7 @@
           "monto": 19778
         },
         "3": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "28-12-2026",
           "cc": "AVSS-TeckCDA25",
@@ -673,7 +673,7 @@
           "monto": 9400
         },
         "4": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-TeckCDA25",
@@ -711,7 +711,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "26-11-2026",
           "cc": "AVSS-TeckCDA25",
@@ -720,7 +720,7 @@
           "monto": 6480
         },
         "1": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "03-12-2026",
           "cc": "AVSS-TeckCDA25",
@@ -750,7 +750,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "07-12-2026",
           "cc": "AVSS-Spence22",
@@ -759,7 +759,7 @@
           "monto": 4990
         },
         "1": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "07-12-2026",
           "cc": "AVSS-Spence22",
@@ -768,7 +768,7 @@
           "monto": 6950
         },
         "2": {
-          "desc": "AlimentaciÃÂ³n",
+          "desc": "AlimentaciÃÂÃÂ³n",
           "tipo": "BL",
           "fecha": "07-12-2026",
           "cc": "AVSS-Spence22",
@@ -799,7 +799,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-LB24",
@@ -808,7 +808,7 @@
           "monto": 11000
         },
         "1": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-LB24",
@@ -817,7 +817,7 @@
           "monto": 18600
         },
         "2": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "10-12-2026",
           "cc": "AVSS-LB24",
@@ -826,7 +826,7 @@
           "monto": 13000
         },
         "3": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "03-12-2026",
           "cc": "AVSS-LB24",
@@ -868,7 +868,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "30-11-2026",
           "cc": "AVSS-PSG",
@@ -895,7 +895,7 @@
           "monto": 3350
         },
         "3": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "01-12-2026",
           "cc": "AVSS-PSG",
@@ -931,7 +931,7 @@
           "monto": 3350
         },
         "7": {
-          "desc": "ArtÃ­culos de Oficina",
+          "desc": "ArtÃÂ­culos de Oficina",
           "tipo": "BL",
           "fecha": "03-12-2026",
           "cc": "AVSS-PSG",
@@ -985,7 +985,7 @@
           "monto": 17000
         },
         "13": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "04-12-2026",
           "cc": "AVSS-PSG",
@@ -1027,7 +1027,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-LB24",
@@ -1036,7 +1036,7 @@
           "monto": 31500
         },
         "1": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-LB24",
@@ -1045,7 +1045,7 @@
           "monto": 23100
         },
         "2": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-LB24",
@@ -1063,7 +1063,7 @@
           "monto": 90000
         },
         "4": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "11-12-2026",
           "cc": "AVSS-LB24",
@@ -1072,7 +1072,7 @@
           "monto": 40000
         },
         "5": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-LB24",
@@ -1162,7 +1162,7 @@
           "tipo": "FE",
           "fecha": "09-12-2026",
           "cc": "AV3S-Gcomer",
-          "prov": "â",
+          "prov": "Ã¢ÂÂ",
           "folio": "202611209",
           "monto": 987794
         }
@@ -1186,7 +1186,7 @@
       "motivos": {},
       "lineasDatos": {
         "0": {
-          "desc": "Servicios InformÃ¡ticos",
+          "desc": "Servicios InformÃÂ¡ticos",
           "tipo": "BL",
           "fecha": "09-12-2026",
           "cc": "AVSS-GG",
@@ -1236,7 +1236,7 @@
           "monto": 180001
         },
         "1": {
-          "desc": "ArtÃ­culos de Oficina",
+          "desc": "ArtÃÂ­culos de Oficina",
           "tipo": "BL",
           "fecha": "04-12-2026",
           "cc": "AVSS-Spence22",
@@ -1245,7 +1245,7 @@
           "monto": 29336
         },
         "2": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "07-12-2026",
           "cc": "AVSS-Spence22",
@@ -1254,7 +1254,7 @@
           "monto": 27300
         },
         "3": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "03-12-2026",
           "cc": "AVSS-Spence22",
@@ -1263,7 +1263,7 @@
           "monto": 22322
         },
         "4": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "07-12-2026",
           "cc": "AVSS-Spence22",
@@ -1272,7 +1272,7 @@
           "monto": 20000
         },
         "5": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1281,7 +1281,7 @@
           "monto": 21000
         },
         "6": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1290,7 +1290,7 @@
           "monto": 21000
         },
         "7": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1299,7 +1299,7 @@
           "monto": 21000
         },
         "8": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1308,7 +1308,7 @@
           "monto": 21000
         },
         "9": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1317,7 +1317,7 @@
           "monto": 26250
         },
         "10": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1326,7 +1326,7 @@
           "monto": 26250
         },
         "11": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1335,7 +1335,7 @@
           "monto": 26250
         },
         "12": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "MovilizaciÃÂ³n",
           "tipo": "BL",
           "fecha": "08-12-2026",
           "cc": "AVSS-Spence22",
@@ -1344,7 +1344,7 @@
           "monto": 26250
         },
         "13": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "AlimentaciÃÂ³n",
           "tipo": "BL",
           "fecha": "03-12-2026",
           "cc": "AVSS-Spence22",
@@ -1715,5 +1715,22 @@
       "total": 4232612
     }
   ],
-  "eliminadas_ids": []
+  "eliminadas_ids": [
+    "CN_20261201",
+    "FD_20261201",
+    "JC_20261202",
+    "JPA_20261203",
+    "JPA_20261204",
+    "LS_20261111",
+    "RC_20261202",
+    "RC_20261207",
+    "TF_20261207",
+    "NP_20261208",
+    "PF_20261208",
+    "LR_20261208",
+    "J_Garrido_20261208",
+    "NT_20261209",
+    "JPA_20261209",
+    "CN_20261208"
+  ]
 }

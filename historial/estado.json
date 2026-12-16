@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-16T01:45:12.166Z",
+  "timestamp": "2026-12-16T01:45:25.165Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -342,13 +342,14 @@
       "fechaValid": "",
       "fechaPago": "",
       "monto": 1657038,
-      "montoAprobado": 315684,
+      "montoAprobado": 547900,
       "validado": false,
       "autorizado": 0,
       "enNomina": false,
       "lineas": {
         "0": "approved",
-        "1": "approved"
+        "1": "approved",
+        "2": "approved"
       },
       "motivos": {},
       "lineasDatos": {

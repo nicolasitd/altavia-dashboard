@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-16T01:43:32.235Z",
+  "timestamp": "2026-12-16T01:44:37.187Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -331,6 +331,97 @@
           "prov": "Boletas Varias",
           "folio": "xxx",
           "monto": 60000
+        }
+      }
+    },
+    "FH_P_20261209": {
+      "codigo": "FH-P-20261209",
+      "xlsxName": "FH-P-20261209.xlsx",
+      "rendidor": "Felipe Halles",
+      "fechaRend": "09-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 1657038,
+      "montoAprobado": 70104,
+      "validado": false,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Pasaje Avión",
+          "tipo": "FE",
+          "fecha": "21-10-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7665559",
+          "monto": 70104
+        },
+        "1": {
+          "desc": "Pasaje Avión",
+          "tipo": "FE",
+          "fecha": "20-11-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7738229",
+          "monto": 245580
+        },
+        "2": {
+          "desc": "Pasaje Avión",
+          "tipo": "FE",
+          "fecha": "25-11-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7748422",
+          "monto": 232216
+        },
+        "3": {
+          "desc": "Pasaje Avión",
+          "tipo": "FE",
+          "fecha": "25-11-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7748591",
+          "monto": 124990
+        },
+        "4": {
+          "desc": "Pasaje Avión",
+          "tipo": "FE",
+          "fecha": "27-11-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7754556",
+          "monto": 451312
+        },
+        "5": {
+          "desc": "Pasaje Avión",
+          "tipo": "FE",
+          "fecha": "30-11-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7761921",
+          "monto": 118770
+        },
+        "6": {
+          "desc": "Pasaje Avión",
+          "tipo": "FE",
+          "fecha": "30-11-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7762014",
+          "monto": 235320
+        },
+        "7": {
+          "desc": "Pasaje Avión",
+          "tipo": "FE",
+          "fecha": "07-12-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7777403",
+          "monto": 178746
         }
       }
     }

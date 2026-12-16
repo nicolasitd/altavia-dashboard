@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-16T03:04:23.443Z",
+  "timestamp": "2026-12-16T03:04:47.250Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1819,6 +1819,34 @@
           "prov": "Boletas Varias",
           "folio": "xxx",
           "monto": 13144
+        }
+      }
+    },
+    "JRR_20261215": {
+      "codigo": "JRR-20261215",
+      "xlsxName": "JRR-20261215.xlsx",
+      "rendidor": "Jorge Rubio",
+      "fechaRend": "15-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 12233,
+      "montoAprobado": 12233,
+      "validado": true,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Desarrollo e Innovación",
+          "tipo": "BL",
+          "fecha": "25-11-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 12233
         }
       }
     }

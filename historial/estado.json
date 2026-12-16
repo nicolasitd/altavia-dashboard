@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-16T02:17:27.609Z",
+  "timestamp": "2026-12-16T02:19:50.178Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -851,7 +851,7 @@
       "fechaPago": "",
       "monto": 1597150,
       "montoAprobado": 1597150,
-      "validado": false,
+      "validado": true,
       "autorizado": 0,
       "enNomina": false,
       "lineas": {
@@ -1147,6 +1147,223 @@
           "prov": "Matriz ideas S.A.",
           "folio": "439311",
           "monto": 106524
+        }
+      }
+    },
+    "TC_20261214": {
+      "codigo": "TC-20261214",
+      "xlsxName": "TC-20261214.xlsx",
+      "rendidor": "Tarjeta Credito",
+      "fechaRend": "14-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 1520773,
+      "montoAprobado": 57728,
+      "validado": false,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "20-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 57728
+        },
+        "1": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "20-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 13178
+        },
+        "2": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "20-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 24000
+        },
+        "3": {
+          "desc": "Alojamiento",
+          "tipo": "FV",
+          "fecha": "20-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Inv. E Inmob. PAT Ltda.",
+          "folio": "6986",
+          "monto": 80000
+        },
+        "4": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "21-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 23000
+        },
+        "5": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "21-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 4250
+        },
+        "6": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "21-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 4250
+        },
+        "7": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "01-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Easy Retail S.A.",
+          "folio": "38993763",
+          "monto": 41241
+        },
+        "8": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "01-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 24200
+        },
+        "9": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "02-10-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 16980
+        },
+        "10": {
+          "desc": "Movilización",
+          "tipo": "BL",
+          "fecha": "04-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 10880
+        },
+        "11": {
+          "desc": "Seguro Camioneta",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 27290
+        },
+        "12": {
+          "desc": "Seguro Camioneta",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 27290
+        },
+        "13": {
+          "desc": "Permiso Circulación",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 214947
+        },
+        "14": {
+          "desc": "Permiso Circulación",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 214947
+        },
+        "15": {
+          "desc": "Permiso Circulación",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 214947
+        },
+        "16": {
+          "desc": "Permiso Circulación",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 214947
+        },
+        "17": {
+          "desc": "Muebles Oficina",
+          "tipo": "FV",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "MercadoLibre Chile Ltda.",
+          "folio": "14984388",
+          "monto": 9881
+        },
+        "18": {
+          "desc": "Seguro Camioneta",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 27290
+        },
+        "19": {
+          "desc": "Seguro Camioneta",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 27290
+        },
+        "20": {
+          "desc": "Seguro Camioneta",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 27290
+        },
+        "21": {
+          "desc": "Permiso Circulación",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 214947
         }
       }
     }

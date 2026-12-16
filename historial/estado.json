@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-16T02:01:04.121Z",
+  "timestamp": "2026-12-16T02:06:52.164Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -751,6 +751,88 @@
           "prov": "Boletas Varias",
           "folio": "xxx",
           "monto": 11000
+        }
+      }
+    },
+    "PF_20261215": {
+      "codigo": "PF-20261215",
+      "xlsxName": "PF-20261215.xlsx",
+      "rendidor": "Plásticos y Fittings Ltda.",
+      "fechaRend": "15-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 423624,
+      "montoAprobado": 40308,
+      "validado": false,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Combustible",
+          "tipo": "BL",
+          "fecha": "11-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 40308
+        },
+        "1": {
+          "desc": "Combustible",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 39731
+        },
+        "2": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "3": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "4": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 8000
+        },
+        "5": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Wurth Chile Ltda",
+          "folio": "2524557",
+          "monto": 228885
+        },
+        "6": {
+          "desc": "Movilización",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 100000
         }
       }
     }

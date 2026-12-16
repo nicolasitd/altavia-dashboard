@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-16T02:57:55.210Z",
+  "timestamp": "2026-12-16T03:01:09.166Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1681,12 +1681,12 @@
       "xlsxName": "IR-20261215.xlsx",
       "rendidor": "IGNACIO RODRIGUEZ",
       "fechaRend": "15-12-2026",
-      "fechaValid": "",
+      "fechaValid": "15-12-2026",
       "fechaPago": "",
       "monto": 20780,
       "montoAprobado": 20780,
       "validado": true,
-      "autorizado": 0,
+      "autorizado": 1,
       "enNomina": false,
       "lineas": {
         "0": "approved"
@@ -1701,6 +1701,115 @@
           "prov": "Boletas Varias",
           "folio": "xxx",
           "monto": 20780
+        }
+      }
+    },
+    "JO_20261215": {
+      "codigo": "JO-20261215",
+      "xlsxName": "JO-20261215.xlsx",
+      "rendidor": "Jhonny Osorio",
+      "fechaRend": "15-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 195834,
+      "montoAprobado": 2500,
+      "validado": false,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Gastos Legales",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 2500
+        },
+        "1": {
+          "desc": "Gastos Legales",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 1100
+        },
+        "2": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 7500
+        },
+        "3": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 2000
+        },
+        "4": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 22500
+        },
+        "5": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3100
+        },
+        "6": {
+          "desc": "Gastos Legales",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 52000
+        },
+        "7": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 22000
+        },
+        "8": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 69990
+        },
+        "9": {
+          "desc": "Desarrollo e Innovación",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 13144
         }
       }
     }

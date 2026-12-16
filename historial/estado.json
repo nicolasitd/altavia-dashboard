@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-16T02:35:59.848Z",
+  "timestamp": "2026-12-16T02:39:55.986Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1387,6 +1387,142 @@
           "prov": "Boletas Varias",
           "folio": "xxx",
           "monto": 214947
+        }
+      }
+    },
+    "TG_20261210": {
+      "codigo": "TG-20261210",
+      "xlsxName": "TG-20261210.xlsx",
+      "rendidor": "Tomas Graell",
+      "fechaRend": "10-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 1000664,
+      "montoAprobado": 25682,
+      "validado": false,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Combustible",
+          "tipo": "BL",
+          "fecha": "02-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 25682
+        },
+        "1": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "28-10-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 17880
+        },
+        "2": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "29-10-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 28050
+        },
+        "3": {
+          "desc": "Alimentación",
+          "tipo": "BL",
+          "fecha": "27-11-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 18700
+        },
+        "4": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "02-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "5": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "02-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "6": {
+          "desc": "Certificados",
+          "tipo": "FV",
+          "fecha": "02-11-2026",
+          "cc": "AVSS-GG",
+          "prov": "Cinco mas dos",
+          "folio": "8386",
+          "monto": 14990
+        },
+        "7": {
+          "desc": "Encomiendas, fletes, correo",
+          "tipo": "BL",
+          "fecha": "19-10-2026",
+          "cc": "AVSS-Desarrollo",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 114347
+        },
+        "8": {
+          "desc": "Mantención oficinas",
+          "tipo": "FV",
+          "fecha": "10-11-2026",
+          "cc": "AVSS-GG",
+          "prov": "Falabella Retail S.A.",
+          "folio": "5889727",
+          "monto": 404980
+        },
+        "9": {
+          "desc": "Servicios Informáticos",
+          "tipo": "BL",
+          "fecha": "07-12-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 24514
+        },
+        "10": {
+          "desc": "Encomiendas, fletes, correo",
+          "tipo": "BL",
+          "fecha": "14-10-2026",
+          "cc": "AVSS-Desarrollo",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 298947
+        },
+        "11": {
+          "desc": "Servicios Informáticos",
+          "tipo": "BL",
+          "fecha": "07-11-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 24514
+        },
+        "12": {
+          "desc": "Estacionamiento",
+          "tipo": "BL",
+          "fecha": "26-10-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 21360
         }
       }
     }

@@ -1,0 +1,2232 @@
+{
+  "version": 1,
+  "timestamp": "2026-12-17T17:18:18.579Z",
+  "rendiciones": {
+    "IR_20260903": {
+      "codigo": "IR-20260903",
+      "xlsxName": "IR-20260903.xlsx",
+      "rendidor": "IGNACIO RODRIGUEZ",
+      "fechaRend": "03-09-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 0,
+      "montoAprobado": 0,
+      "validado": false,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {},
+      "motivos": {},
+      "lineasDatos": {}
+    },
+    "CN_20261215": {
+      "codigo": "CN-20261215",
+      "xlsxName": "CN-20261215.xlsx",
+      "rendidor": "Claudio Navarro",
+      "fechaRend": "15-12-2026",
+      "fechaValid": "15-12-2026",
+      "fechaPago": "17-12-2026",
+      "monto": 275765,
+      "montoAprobado": 275765,
+      "validado": true,
+      "autorizado": 1,
+      "enNomina": true,
+      "lineas": {
+        "0": "approved",
+        "1": "approved",
+        "2": "approved",
+        "3": "approved",
+        "4": "approved",
+        "5": "approved",
+        "6": "approved",
+        "7": "approved",
+        "8": "approved",
+        "9": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "BL",
+          "fecha": "09-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 23990
+        },
+        "1": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "BL",
+          "fecha": "09-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 47980
+        },
+        "2": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 27300
+        },
+        "3": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "10-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 11850
+        },
+        "4": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "10-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 9400
+        },
+        "5": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "10-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 21045
+        },
+        "6": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "07-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 5000
+        },
+        "7": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 20000
+        },
+        "8": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 45150
+        },
+        "9": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 64050
+        }
+      }
+    },
+    "CRG_20261215": {
+      "codigo": "CRG-20261215",
+      "xlsxName": "CRG-20261215.xlsx",
+      "rendidor": "Cristian Andrés Rojo González",
+      "fechaRend": "15-12-2026",
+      "fechaValid": "15-12-2026",
+      "fechaPago": "17-12-2026",
+      "monto": 628242,
+      "montoAprobado": 628242,
+      "validado": true,
+      "autorizado": 1,
+      "enNomina": true,
+      "lineas": {
+        "0": "approved",
+        "1": "approved",
+        "2": "approved",
+        "3": "approved",
+        "4": "approved",
+        "5": "approved",
+        "6": "approved",
+        "7": "approved",
+        "8": "approved",
+        "9": "approved",
+        "10": "approved",
+        "11": "approved",
+        "12": "approved",
+        "13": "approved",
+        "14": "approved",
+        "15": "approved",
+        "16": "approved",
+        "17": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "InstalaciÃ³n Faenas",
+          "tipo": "BL",
+          "fecha": "01-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 99990
+        },
+        "1": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "01-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 23100
+        },
+        "2": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "08-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 23100
+        },
+        "3": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "03-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 29664
+        },
+        "4": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "03-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 1990
+        },
+        "5": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "08-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 20000
+        },
+        "6": {
+          "desc": "Encomiendas, fletes, correo",
+          "tipo": "BL",
+          "fecha": "08-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 34000
+        },
+        "7": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "08-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3000
+        },
+        "8": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "10-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 25589
+        },
+        "9": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "10-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 4290
+        },
+        "10": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 20000
+        },
+        "11": {
+          "desc": "Estacionamiento",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 1100
+        },
+        "12": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "FV",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Adm. Supermercados Hiper Ltda.",
+          "folio": "81079331",
+          "monto": 77419
+        },
+        "13": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "01-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 50000
+        },
+        "14": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "03-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 60000
+        },
+        "15": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "08-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 15000
+        },
+        "16": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "08-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 80000
+        },
+        "17": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "10-12-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 60000
+        }
+      }
+    },
+    "FH_P_20261209": {
+      "codigo": "FH-P-20261209",
+      "xlsxName": "FH-P-20261209.xlsx",
+      "rendidor": "Felipe Halles",
+      "fechaRend": "09-12-2026",
+      "fechaValid": "15-12-2026",
+      "fechaPago": "17-12-2026",
+      "monto": 1657038,
+      "montoAprobado": 1657038,
+      "validado": true,
+      "autorizado": 1,
+      "enNomina": true,
+      "lineas": {
+        "0": "approved",
+        "1": "approved",
+        "2": "approved",
+        "3": "approved",
+        "4": "approved",
+        "5": "approved",
+        "6": "approved",
+        "7": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Pasaje AviÃ³n",
+          "tipo": "FE",
+          "fecha": "21-10-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7665559",
+          "monto": 70104
+        },
+        "1": {
+          "desc": "Pasaje AviÃ³n",
+          "tipo": "FE",
+          "fecha": "20-11-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7738229",
+          "monto": 245580
+        },
+        "2": {
+          "desc": "Pasaje AviÃ³n",
+          "tipo": "FE",
+          "fecha": "25-11-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7748422",
+          "monto": 232216
+        },
+        "3": {
+          "desc": "Pasaje AviÃ³n",
+          "tipo": "FE",
+          "fecha": "25-11-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7748591",
+          "monto": 124990
+        },
+        "4": {
+          "desc": "Pasaje AviÃ³n",
+          "tipo": "FE",
+          "fecha": "27-11-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7754556",
+          "monto": 451312
+        },
+        "5": {
+          "desc": "Pasaje AviÃ³n",
+          "tipo": "FE",
+          "fecha": "30-11-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7761921",
+          "monto": 118770
+        },
+        "6": {
+          "desc": "Pasaje AviÃ³n",
+          "tipo": "FE",
+          "fecha": "30-11-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7762014",
+          "monto": 235320
+        },
+        "7": {
+          "desc": "Pasaje AviÃ³n",
+          "tipo": "FE",
+          "fecha": "07-12-2026",
+          "cc": "FH-P",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "7777403",
+          "monto": 178746
+        }
+      }
+    },
+    "JG_20261215": {
+      "codigo": "JG-20261215",
+      "xlsxName": "JG-20261215.xlsx",
+      "rendidor": "Jocelyne Garrido",
+      "fechaRend": "15-12-2026",
+      "fechaValid": "15-12-2026",
+      "fechaPago": "17-12-2026",
+      "monto": 28150,
+      "montoAprobado": 28150,
+      "validado": true,
+      "autorizado": 1,
+      "enNomina": true,
+      "lineas": {
+        "0": "approved",
+        "1": "approved",
+        "2": "approved",
+        "3": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Bienestar",
+          "tipo": "BL",
+          "fecha": "10-12-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 6100
+        },
+        "1": {
+          "desc": "Bienestar",
+          "tipo": "BL",
+          "fecha": "09-12-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 12000
+        },
+        "2": {
+          "desc": "Bienestar",
+          "tipo": "BL",
+          "fecha": "09-12-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3400
+        },
+        "3": {
+          "desc": "Bienestar",
+          "tipo": "BL",
+          "fecha": "10-12-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 6650
+        }
+      }
+    },
+    "LR_20261215": {
+      "codigo": "LR-20261215",
+      "xlsxName": "LR-20261215.xlsx",
+      "rendidor": "Luis Rojo",
+      "fechaRend": "15-12-2026",
+      "fechaValid": "15-12-2026",
+      "fechaPago": "17-12-2026",
+      "monto": 567000,
+      "montoAprobado": 567000,
+      "validado": true,
+      "autorizado": 1,
+      "enNomina": true,
+      "lineas": {
+        "0": "approved",
+        "1": "approved",
+        "2": "approved",
+        "3": "approved",
+        "4": "approved",
+        "5": "approved",
+        "6": "approved",
+        "7": "approved",
+        "8": "approved",
+        "9": "approved",
+        "10": "approved",
+        "11": "approved",
+        "12": "approved",
+        "13": "approved",
+        "14": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Estacionamiento",
+          "tipo": "BL",
+          "fecha": "09-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 2200
+        },
+        "1": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "09-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 13000
+        },
+        "2": {
+          "desc": "Lavado de Camioneta",
+          "tipo": "FV",
+          "fecha": "09-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "CARWASH PREMIUM SPA",
+          "folio": "233",
+          "monto": 50000
+        },
+        "3": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "09-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "4": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "09-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 6000
+        },
+        "5": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "13-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 89000
+        },
+        "6": {
+          "desc": "Alojamiento",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 142800
+        },
+        "7": {
+          "desc": "MantenciÃ³n Camioneta",
+          "tipo": "BL",
+          "fecha": "11-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 105000
+        },
+        "8": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "10-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 10000
+        },
+        "9": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "10-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 23150
+        },
+        "10": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "02-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 30000
+        },
+        "11": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 8300
+        },
+        "12": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 9200
+        },
+        "13": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 40000
+        },
+        "14": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "17-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 35000
+        }
+      }
+    },
+    "MT_20261211": {
+      "codigo": "MT-20261211",
+      "xlsxName": "MT-20261211.xlsx",
+      "rendidor": "Melissa Tapia Manque",
+      "fechaRend": "11-12-2026",
+      "fechaValid": "15-12-2026",
+      "fechaPago": "17-12-2026",
+      "monto": 76000,
+      "montoAprobado": 76000,
+      "validado": true,
+      "autorizado": 1,
+      "enNomina": true,
+      "lineas": {
+        "0": "approved",
+        "1": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "30-11-2026",
+          "cc": "AVSS-CMLP22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 38000
+        },
+        "1": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "30-11-2026",
+          "cc": "AVSS-CMLP22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 38000
+        }
+      }
+    },
+    "NP_20261214": {
+      "codigo": "NP-20261214",
+      "xlsxName": "NP-20261214.xlsx",
+      "rendidor": "Ninivel Pereira",
+      "fechaRend": "14-12-2026",
+      "fechaValid": "15-12-2026",
+      "fechaPago": "17-12-2026",
+      "monto": 52600,
+      "montoAprobado": 52600,
+      "validado": true,
+      "autorizado": 1,
+      "enNomina": true,
+      "lineas": {
+        "0": "approved",
+        "1": "approved",
+        "2": "approved",
+        "3": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 10000
+        },
+        "1": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 18600
+        },
+        "2": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "17-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 13000
+        },
+        "3": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "10-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 11000
+        }
+      }
+    },
+    "PF_20261215": {
+      "codigo": "PF-20261215",
+      "xlsxName": "PF-20261215.xlsx",
+      "rendidor": "Plásticos y Fittings Ltda.",
+      "fechaRend": "15-12-2026",
+      "fechaValid": "15-12-2026",
+      "fechaPago": "17-12-2026",
+      "monto": 423624,
+      "montoAprobado": 423624,
+      "validado": true,
+      "autorizado": 1,
+      "enNomina": true,
+      "lineas": {
+        "0": "approved",
+        "1": "approved",
+        "2": "approved",
+        "3": "approved",
+        "4": "approved",
+        "5": "approved",
+        "6": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Combustible",
+          "tipo": "BL",
+          "fecha": "11-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 40308
+        },
+        "1": {
+          "desc": "Combustible",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 39731
+        },
+        "2": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "3": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "4": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 8000
+        },
+        "5": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Wurth Chile Ltda",
+          "folio": "2524557",
+          "monto": 228885
+        },
+        "6": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 100000
+        }
+      }
+    },
+    "TC_20261211": {
+      "codigo": "TC-20261211",
+      "xlsxName": "TC-20261211.xlsx",
+      "rendidor": "Tarjeta Credito",
+      "fechaRend": "11-12-2026",
+      "fechaValid": "15-12-2026",
+      "fechaPago": "",
+      "monto": 1597150,
+      "montoAprobado": 1597150,
+      "validado": true,
+      "autorizado": 1,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved",
+        "1": "approved",
+        "2": "approved",
+        "3": "approved",
+        "4": "approved",
+        "5": "approved",
+        "6": "approved",
+        "7": "approved",
+        "8": "approved",
+        "9": "approved",
+        "10": "approved",
+        "11": "approved",
+        "12": "approved",
+        "13": "approved",
+        "14": "approved",
+        "15": "approved",
+        "16": "approved",
+        "17": "approved",
+        "18": "approved",
+        "19": "approved",
+        "20": "approved",
+        "21": "approved",
+        "22": "approved",
+        "23": "approved",
+        "24": "approved",
+        "25": "approved",
+        "26": "approved",
+        "27": "approved",
+        "28": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Traslado Camioneta",
+          "tipo": "BL",
+          "fecha": "22-07-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 10697
+        },
+        "1": {
+          "desc": "Traslado Camioneta",
+          "tipo": "BL",
+          "fecha": "23-07-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 10036
+        },
+        "2": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "BL",
+          "fecha": "23-07-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 877890
+        },
+        "3": {
+          "desc": "Lavado de Camioneta",
+          "tipo": "BL",
+          "fecha": "27-07-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 10200
+        },
+        "4": {
+          "desc": "Combustible",
+          "tipo": "FV",
+          "fecha": "28-07-2026",
+          "cc": "AVSS-GG",
+          "prov": "Inversiones Itata Ltda.",
+          "folio": "158158",
+          "monto": 18600
+        },
+        "5": {
+          "desc": "ArtÃ­culos de Oficina",
+          "tipo": "FV",
+          "fecha": "28-07-2026",
+          "cc": "AVSS-Desarrollo",
+          "prov": "Fryk Spa",
+          "folio": "4011",
+          "monto": 14607
+        },
+        "6": {
+          "desc": "ArtÃ­culos de Oficina",
+          "tipo": "FV",
+          "fecha": "28-07-2026",
+          "cc": "AVSS-GG",
+          "prov": "Jardin de Hadas",
+          "folio": "1019766",
+          "monto": 55990
+        },
+        "7": {
+          "desc": "Desarrollo e InnovaciÃ³n",
+          "tipo": "FV",
+          "fecha": "11-12-2026",
+          "cc": "AVSS-Desarrollo",
+          "prov": "Sodimac S.A.",
+          "folio": "148761807",
+          "monto": 111693
+        },
+        "8": {
+          "desc": "Estacionamiento",
+          "tipo": "BL",
+          "fecha": "29-07-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 1300
+        },
+        "9": {
+          "desc": "Desarrollo e InnovaciÃ³n",
+          "tipo": "FV",
+          "fecha": "29-07-2026",
+          "cc": "AVSS-GG",
+          "prov": "Steck y Cia. Ltda.",
+          "folio": "28434",
+          "monto": 11960
+        },
+        "10": {
+          "desc": "Lavado de Camioneta",
+          "tipo": "BL",
+          "fecha": "30-07-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 4400
+        },
+        "11": {
+          "desc": "Traslado Camioneta",
+          "tipo": "BL",
+          "fecha": "04-08-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3693
+        },
+        "12": {
+          "desc": "Traslado Camioneta",
+          "tipo": "BL",
+          "fecha": "05-08-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 4193
+        },
+        "13": {
+          "desc": "ArtÃ­culos de Oficina",
+          "tipo": "FV",
+          "fecha": "27-08-2026",
+          "cc": "AVSS-GG",
+          "prov": "Wyss Toledo Limitada",
+          "folio": "9495",
+          "monto": 6800
+        },
+        "14": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "BL",
+          "fecha": "10-08-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 33400
+        },
+        "15": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "13-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 17380
+        },
+        "16": {
+          "desc": "Desarrollo e InnovaciÃ³n",
+          "tipo": "FV",
+          "fecha": "17-08-2026",
+          "cc": "AVSS-GG",
+          "prov": "Ferroconstru SpA.",
+          "folio": "158777",
+          "monto": 23280
+        },
+        "17": {
+          "desc": "Desarrollo e InnovaciÃ³n",
+          "tipo": "FV",
+          "fecha": "17-08-2026",
+          "cc": "AVSS-GG",
+          "prov": "Importadora Zelo",
+          "folio": "48",
+          "monto": 9057
+        },
+        "18": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "18-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 4250
+        },
+        "19": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "18-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 11980
+        },
+        "20": {
+          "desc": "Estacionamiento",
+          "tipo": "BL",
+          "fecha": "18-08-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 5150
+        },
+        "21": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "18-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 4250
+        },
+        "22": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "18-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 16780
+        },
+        "23": {
+          "desc": "Alojamiento",
+          "tipo": "FV",
+          "fecha": "18-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Inversiones e inmoviliaria Pat Spa",
+          "folio": "6980",
+          "monto": 160000
+        },
+        "24": {
+          "desc": "Desarrollo e InnovaciÃ³n",
+          "tipo": "BL",
+          "fecha": "19-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 4300
+        },
+        "25": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "19-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 24560
+        },
+        "26": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "19-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 24000
+        },
+        "27": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "18-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 10180
+        },
+        "28": {
+          "desc": "ArtÃ­culos de Oficina",
+          "tipo": "FV",
+          "fecha": "07-08-2026",
+          "cc": "AVSS-GG",
+          "prov": "Matriz ideas S.A.",
+          "folio": "439311",
+          "monto": 106524
+        }
+      }
+    },
+    "TC_20261214": {
+      "codigo": "TC-20261214",
+      "xlsxName": "TC-20261214.xlsx",
+      "rendidor": "Tarjeta Credito",
+      "fechaRend": "14-12-2026",
+      "fechaValid": "15-12-2026",
+      "fechaPago": "",
+      "monto": 1520773,
+      "montoAprobado": 1496573,
+      "validado": true,
+      "autorizado": 1,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved",
+        "1": "approved",
+        "2": "approved",
+        "3": "approved",
+        "4": "approved",
+        "5": "approved",
+        "6": "approved",
+        "7": "approved",
+        "8": "rejected",
+        "9": "approved",
+        "10": "approved",
+        "11": "approved",
+        "12": "approved",
+        "13": "approved",
+        "14": "approved",
+        "15": "approved",
+        "16": "approved",
+        "17": "approved",
+        "18": "approved",
+        "19": "approved",
+        "20": "approved",
+        "21": "approved"
+      },
+      "motivos": {
+        "8": "se descuentan 2.000 por propina"
+      },
+      "lineasDatos": {
+        "0": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "20-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 57728
+        },
+        "1": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "20-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 13178
+        },
+        "2": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "20-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 24000
+        },
+        "3": {
+          "desc": "Alojamiento",
+          "tipo": "FV",
+          "fecha": "20-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Inv. E Inmob. PAT Ltda.",
+          "folio": "6986",
+          "monto": 80000
+        },
+        "4": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "21-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 23000
+        },
+        "5": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "21-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 4250
+        },
+        "6": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "21-08-2026",
+          "cc": "AVSS-TeckCDA25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 4250
+        },
+        "7": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "FV",
+          "fecha": "01-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Easy Retail S.A.",
+          "folio": "38993763",
+          "monto": 41241
+        },
+        "8": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "01-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 24200
+        },
+        "9": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "02-10-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 16980
+        },
+        "10": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "04-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 10880
+        },
+        "11": {
+          "desc": "Seguro Camioneta",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 27290
+        },
+        "12": {
+          "desc": "Seguro Camioneta",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 27290
+        },
+        "13": {
+          "desc": "Permiso CirculaciÃ³n",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 214947
+        },
+        "14": {
+          "desc": "Permiso CirculaciÃ³n",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 214947
+        },
+        "15": {
+          "desc": "Permiso CirculaciÃ³n",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 214947
+        },
+        "16": {
+          "desc": "Permiso CirculaciÃ³n",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 214947
+        },
+        "17": {
+          "desc": "Muebles Oficina",
+          "tipo": "FV",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "MercadoLibre Chile Ltda.",
+          "folio": "14984388",
+          "monto": 9881
+        },
+        "18": {
+          "desc": "Seguro Camioneta",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 27290
+        },
+        "19": {
+          "desc": "Seguro Camioneta",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 27290
+        },
+        "20": {
+          "desc": "Seguro Camioneta",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 27290
+        },
+        "21": {
+          "desc": "Permiso CirculaciÃ³n",
+          "tipo": "BL",
+          "fecha": "08-09-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 214947
+        }
+      }
+    },
+    "TG_20261210": {
+      "codigo": "TG-20261210",
+      "xlsxName": "TG-20261210.xlsx",
+      "rendidor": "Tomas Graell",
+      "fechaRend": "10-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 1000664,
+      "montoAprobado": 1000664,
+      "validado": true,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved",
+        "1": "approved",
+        "2": "approved",
+        "3": "approved",
+        "4": "approved",
+        "5": "approved",
+        "6": "approved",
+        "7": "approved",
+        "8": "approved",
+        "9": "approved",
+        "10": "approved",
+        "11": "approved",
+        "12": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Combustible",
+          "tipo": "BL",
+          "fecha": "02-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 25682
+        },
+        "1": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "28-10-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 17880
+        },
+        "2": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "29-10-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 28050
+        },
+        "3": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "27-11-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 18700
+        },
+        "4": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "02-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "5": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "02-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "6": {
+          "desc": "Certificados",
+          "tipo": "FV",
+          "fecha": "02-11-2026",
+          "cc": "AVSS-GG",
+          "prov": "Cinco mas dos",
+          "folio": "8386",
+          "monto": 14990
+        },
+        "7": {
+          "desc": "Encomiendas, fletes, correo",
+          "tipo": "BL",
+          "fecha": "19-10-2026",
+          "cc": "AVSS-Desarrollo",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 114347
+        },
+        "8": {
+          "desc": "MantenciÃ³n oficinas",
+          "tipo": "FV",
+          "fecha": "10-11-2026",
+          "cc": "AVSS-GG",
+          "prov": "Falabella Retail S.A.",
+          "folio": "5889727",
+          "monto": 404980
+        },
+        "9": {
+          "desc": "Servicios InformÃ¡ticos",
+          "tipo": "BL",
+          "fecha": "07-12-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 24514
+        },
+        "10": {
+          "desc": "Encomiendas, fletes, correo",
+          "tipo": "BL",
+          "fecha": "14-10-2026",
+          "cc": "AVSS-Desarrollo",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 298947
+        },
+        "11": {
+          "desc": "Servicios InformÃ¡ticos",
+          "tipo": "BL",
+          "fecha": "07-11-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 24514
+        },
+        "12": {
+          "desc": "Estacionamiento",
+          "tipo": "BL",
+          "fecha": "26-10-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 21360
+        }
+      }
+    },
+    "WO_20261209": {
+      "codigo": "WO-20261209",
+      "xlsxName": "WO-20261209.xlsx",
+      "rendidor": "William Orrego",
+      "fechaRend": "09-12-2026",
+      "fechaValid": "15-12-2026",
+      "fechaPago": "17-12-2026",
+      "monto": 130770,
+      "montoAprobado": 130770,
+      "validado": true,
+      "autorizado": 1,
+      "enNomina": true,
+      "lineas": {
+        "0": "approved",
+        "1": "approved",
+        "2": "approved",
+        "3": "approved",
+        "4": "approved",
+        "5": "approved",
+        "6": "approved",
+        "7": "approved",
+        "8": "approved",
+        "9": "approved",
+        "10": "approved",
+        "11": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "30-11-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 25000
+        },
+        "1": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "04-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 2850
+        },
+        "2": {
+          "desc": "MantenciÃ³n Camioneta",
+          "tipo": "BL",
+          "fecha": "04-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 4000
+        },
+        "3": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "04-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 2850
+        },
+        "4": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "04-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 15600
+        },
+        "5": {
+          "desc": "Aditivos e Insumos de Proyectos",
+          "tipo": "BL",
+          "fecha": "05-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 39770
+        },
+        "6": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "06-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 2850
+        },
+        "7": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "06-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 2850
+        },
+        "8": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "08-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "9": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "09-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "10": {
+          "desc": "Aseo",
+          "tipo": "BL",
+          "fecha": "09-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 5200
+        },
+        "11": {
+          "desc": "MovilizaciÃ³n",
+          "tipo": "BL",
+          "fecha": "09-12-2026",
+          "cc": "AVSS-PSG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 23100
+        }
+      }
+    },
+    "IR_20261215": {
+      "codigo": "IR-20261215",
+      "xlsxName": "IR-20261215.xlsx",
+      "rendidor": "IGNACIO RODRIGUEZ",
+      "fechaRend": "15-12-2026",
+      "fechaValid": "15-12-2026",
+      "fechaPago": "17-12-2026",
+      "monto": 20780,
+      "montoAprobado": 20780,
+      "validado": true,
+      "autorizado": 1,
+      "enNomina": true,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Servicios InformÃ¡ticos",
+          "tipo": "BL",
+          "fecha": "13-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 20780
+        }
+      }
+    },
+    "JO_20261215": {
+      "codigo": "JO-20261215",
+      "xlsxName": "JO-20261215.xlsx",
+      "rendidor": "Jhonny Osorio",
+      "fechaRend": "15-12-2026",
+      "fechaValid": "16-12-2026",
+      "fechaPago": "17-12-2026",
+      "monto": 195834,
+      "montoAprobado": 195834,
+      "validado": true,
+      "autorizado": 1,
+      "enNomina": true,
+      "lineas": {
+        "0": "approved",
+        "1": "approved",
+        "2": "approved",
+        "3": "approved",
+        "4": "approved",
+        "5": "approved",
+        "6": "approved",
+        "7": "approved",
+        "8": "approved",
+        "9": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Gastos Legales",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 2500
+        },
+        "1": {
+          "desc": "Gastos Legales",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 1100
+        },
+        "2": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 7500
+        },
+        "3": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 2000
+        },
+        "4": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 22500
+        },
+        "5": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3100
+        },
+        "6": {
+          "desc": "Gastos Legales",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 52000
+        },
+        "7": {
+          "desc": "AlimentaciÃ³n",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 22000
+        },
+        "8": {
+          "desc": "Materiales de Proyectos",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 69990
+        },
+        "9": {
+          "desc": "Desarrollo e InnovaciÃ³n",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 13144
+        }
+      }
+    },
+    "JRR_20261215": {
+      "codigo": "JRR-20261215",
+      "xlsxName": "JRR-20261215.xlsx",
+      "rendidor": "Jorge Rubio",
+      "fechaRend": "15-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 12233,
+      "montoAprobado": 12233,
+      "validado": true,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Desarrollo e InnovaciÃ³n",
+          "tipo": "BL",
+          "fecha": "25-11-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 12233
+        }
+      }
+    }
+  },
+  "nominas": [
+    {
+      "fecha": "15-07-2026",
+      "ids": [
+        "CN_20260714",
+        "FD_20260713",
+        "JC_20260708",
+        "LR_20260713",
+        "PF_20260714"
+      ],
+      "total": 2298322
+    },
+    {
+      "fecha": "23-07-2026",
+      "ids": [
+        "CN_20260721",
+        "CR_20260721",
+        "EPP_20260721",
+        "IR_20260715",
+        "JG_20260722",
+        "NP_20260715",
+        "NP_20260720",
+        "NR_20260721",
+        "NV_20260718",
+        "PF_20260721",
+        "LR_20260721"
+      ],
+      "total": 3388569
+    },
+    {
+      "fecha": "29-07-2026",
+      "ids": [
+        "CL_20260727"
+      ],
+      "total": 380120
+    },
+    {
+      "fecha": "30-07-2026",
+      "ids": [
+        "CN_20260728",
+        "JC_20260727",
+        "JO_20260727",
+        "LR_20260727",
+        "LS_20260728",
+        "MT_20260728",
+        "PF_20260728",
+        "RC_20260727",
+        "TC_20260728"
+      ],
+      "total": 3836908
+    },
+    {
+      "fecha": "06-08-2026",
+      "ids": [
+        "FZ_20260731",
+        "NP_20260803",
+        "TF_20260803",
+        "PF_20260804",
+        "CR_20260804",
+        "CN_20260804",
+        "LR_20260804",
+        "JG_20260805"
+      ],
+      "total": 2259264
+    },
+    {
+      "fecha": "11-08-2026",
+      "ids": [
+        "NT_20260603"
+      ],
+      "total": 91482
+    },
+    {
+      "fecha": "13-08-2026",
+      "ids": [
+        "FD_20260811",
+        "JC_20260811",
+        "NP_20260810",
+        "NR_20260810",
+        "PF_20260811",
+        "LR_20260811",
+        "CN_20260811"
+      ],
+      "total": 2077707
+    },
+    {
+      "fecha": "19-08-2026",
+      "ids": [
+        "EV_20260815",
+        "FH_P_20260817",
+        "IR_20260813",
+        "MT_20260818",
+        "NP_20260818",
+        "PF_20260818",
+        "WO_20260818",
+        "CN_20260818",
+        "CRG_20260818"
+      ],
+      "total": 4664958
+    },
+    {
+      "fecha": "26-08-2026",
+      "ids": [
+        "CN_20260825",
+        "CZ_20260825",
+        "FD_20260825",
+        "IR_20260821",
+        "JC_20260824",
+        "JO_20260825",
+        "NP_20260824",
+        "PF_20260825"
+      ],
+      "total": 1710795
+    },
+    {
+      "fecha": "03-09-2026",
+      "ids": [
+        "CL_20260831",
+        "CN_20260901",
+        "CRG_20260901",
+        "FH_P_20260831",
+        "FZ_20260828",
+        "JGarrido_20260826",
+        "MT_20260831",
+        "NP_20260831",
+        "NR_20260901",
+        "NV_20260828",
+        "PF_20260901",
+        "RC_20260831",
+        "WO_20260901",
+        "LR_20260901",
+        "FH_20260831",
+        "FHING_20260828",
+        "FH_PINM_20260829"
+      ],
+      "total": 11893612
+    },
+    {
+      "fecha": "09-09-2026",
+      "ids": [
+        "IR_20260908",
+        "CN_20260908",
+        "RC_20260908",
+        "PF_20260908",
+        "NP_20260907",
+        "LS_20260902",
+        "LR_20260908",
+        "AD_20260902"
+      ],
+      "total": 2593354
+    },
+    {
+      "fecha": "17-09-2026",
+      "ids": [
+        "TF_20260911",
+        "CN_20260915",
+        "JC_20260915",
+        "LR_20260915",
+        "NP_20260914",
+        "NV_20260916",
+        "PF_20260915",
+        "TC_20260915"
+      ],
+      "total": 2588092
+    },
+    {
+      "fecha": "24-09-2026",
+      "ids": [
+        "EP_20260916",
+        "FD_20260922",
+        "FZ_20260921",
+        "IR_20260917",
+        "NP_20260921",
+        "RC_20260921",
+        "CRG_20260922",
+        "PF_20260921",
+        "CN_20260922"
+      ],
+      "total": 2258653
+    },
+    {
+      "fecha": "01-10-2026",
+      "ids": [
+        "CZ_20260915",
+        "JPA_20260925",
+        "LR_20260923",
+        "MT_20260928",
+        "NP_20260928",
+        "NVC_20260927",
+        "PF_20260929",
+        "CRG_20260929",
+        "JO_20260929",
+        "CN_20260929",
+        "JC_20260930"
+      ],
+      "total": 2757355
+    },
+    {
+      "fecha": "08-10-2026",
+      "ids": [
+        "PF_20261006",
+        "NP_20261005",
+        "FD_20261006",
+        "IR_20261005",
+        "CN_20261006",
+        "LS_20261006",
+        "RM_20261007",
+        "TG_20261007"
+      ],
+      "total": 4232982
+    },
+    {
+      "fecha": "15-10-2026",
+      "ids": [
+        "CN_20261013",
+        "NV_20261011",
+        "PF_20261013",
+        "NP_20261013",
+        "LR_20261013",
+        "JPA_20261014",
+        "CRG_20261013"
+      ],
+      "total": 2038029
+    },
+    {
+      "fecha": "23-10-2026",
+      "ids": [
+        "CZ_20261020",
+        "FD_20261020",
+        "JC_20261020",
+        "JRR_20261014",
+        "LR_20261020",
+        "NP_20261019",
+        "PF_20261020"
+      ],
+      "total": 1493236
+    },
+    {
+      "fecha": "29-10-2026",
+      "ids": [
+        "PF_20261027",
+        "JR_20261023",
+        "CN_20261027",
+        "JO_20261027",
+        "RC_20261027",
+        "NP_20261027",
+        "MT_20261027",
+        "LS_20261026",
+        "LR_20261027",
+        "EV_20261027",
+        "CRG_20261027",
+        "CA_20261026"
+      ],
+      "total": 3853168
+    },
+    {
+      "fecha": "05-11-2026",
+      "ids": [
+        "CL_20261102",
+        "CN_20261103",
+        "FD_20261103",
+        "FH_20261007",
+        "JG_20261103",
+        "JPA_20261102",
+        "JPA_20261103",
+        "LR_20261103",
+        "NP_20261102",
+        "PF_20261103",
+        "FH_ING_20261013",
+        "NT_20261104",
+        "EP_20261104",
+        "NV_20261029",
+        "RC_20261102",
+        "WO_20261103"
+      ],
+      "total": 5401783
+    },
+    {
+      "fecha": "11-11-2026",
+      "ids": [
+        "AA_20261109",
+        "CN_20261110",
+        "CZ_20261110",
+        "JC_20261110",
+        "LR_20261110",
+        "NP_20261109",
+        "PF_20261110"
+      ],
+      "total": 1734928
+    },
+    {
+      "fecha": "19-11-2026",
+      "ids": [
+        "CN_20261117",
+        "CRG_20261117",
+        "FD_20261117",
+        "FH_P_20261116",
+        "LS_20261109",
+        "NP_20261116",
+        "PF_20261117",
+        "TF_20261119",
+        "IR_20261116",
+        "FH_P_20261117",
+        "LR_20261117",
+        "EP_20261104"
+      ],
+      "total": 6646018
+    },
+    {
+      "fecha": "26-11-2026",
+      "ids": [
+        "CN_20261124",
+        "czc_20261117",
+        "JPA_20261123",
+        "LR_20261124",
+        "MT_20261123",
+        "NP_20261123",
+        "NV_20261118",
+        "RC_20261124",
+        "WO_20261119",
+        "PF_20261124",
+        "JPA_20261125",
+        "EV_20261125"
+      ],
+      "total": 2100614
+    },
+    {
+      "fecha": "03-12-2026",
+      "ids": [
+        "CRG_20261130",
+        "JA_20261201",
+        "LR_20261201",
+        "NP_20261130",
+        "NT_20261126",
+        "PF_20261201"
+      ],
+      "total": 1754304
+    },
+    {
+      "fecha": "10-12-2026",
+      "ids": [
+        "CN_20261201",
+        "FD_20261201",
+        "JC_20261202",
+        "JPA_20261203",
+        "JPA_20261204",
+        "LS_20261111",
+        "RC_20261202",
+        "RC_20261207",
+        "NP_20261208",
+        "PF_20261208",
+        "LR_20261208",
+        "J_Garrido_20261208",
+        "NT_20261209",
+        "JPA_20261209",
+        "CN_20261208"
+      ],
+      "total": 4232612
+    },
+    {
+      "fecha": "17-12-2026",
+      "ids": [
+        "CN_20261215",
+        "CRG_20261215",
+        "FH_P_20261209",
+        "JG_20261215",
+        "LR_20261215",
+        "MT_20261211",
+        "NP_20261214",
+        "PF_20261215",
+        "WO_20261209",
+        "IR_20261215",
+        "JO_20261215"
+      ],
+      "total": 4055803
+    }
+  ],
+  "eliminadas_ids": []
+}

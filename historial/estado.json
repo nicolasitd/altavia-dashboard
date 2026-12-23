@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-23T15:37:22.907Z",
+  "timestamp": "2026-12-23T15:38:09.848Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -585,6 +585,61 @@
           "prov": "Boletas Varias",
           "folio": "xxx",
           "monto": 35000
+        }
+      }
+    },
+    "NP_20261221": {
+      "codigo": "NP-20261221",
+      "xlsxName": "NP-20261221.xlsx",
+      "rendidor": "Ninivel Pereira",
+      "fechaRend": "21-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 52100,
+      "montoAprobado": 18600,
+      "validado": false,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Movilización",
+          "tipo": "BL",
+          "fecha": "21-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 18600
+        },
+        "1": {
+          "desc": "Movilización",
+          "tipo": "BL",
+          "fecha": "21-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 10000
+        },
+        "2": {
+          "desc": "Movilización",
+          "tipo": "BL",
+          "fecha": "24-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 13000
+        },
+        "3": {
+          "desc": "Movilización",
+          "tipo": "BL",
+          "fecha": "17-12-2026",
+          "cc": "AVSS-LB24",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 10500
         }
       }
     }

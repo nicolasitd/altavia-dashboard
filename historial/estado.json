@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-23T16:05:26.836Z",
+  "timestamp": "2026-12-23T16:05:35.036Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1309,12 +1309,12 @@
       "xlsxName": "RC-20261221.xlsx",
       "rendidor": "Roberto Contreras",
       "fechaRend": "21-12-2026",
-      "fechaValid": "",
+      "fechaValid": "23-12-2026",
       "fechaPago": "",
       "monto": 91482,
       "montoAprobado": 91482,
-      "validado": false,
-      "autorizado": 0,
+      "validado": true,
+      "autorizado": 1,
       "enNomina": false,
       "lineas": {
         "0": "approved",

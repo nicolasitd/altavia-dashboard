@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-23T15:43:52.571Z",
+  "timestamp": "2026-12-23T15:44:05.838Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -661,7 +661,7 @@
       "fechaValid": "",
       "fechaPago": "",
       "monto": 502394,
-      "montoAprobado": 93672,
+      "montoAprobado": 103662,
       "validado": false,
       "autorizado": 0,
       "enNomina": false,
@@ -673,7 +673,8 @@
         "4": "approved",
         "5": "approved",
         "6": "approved",
-        "7": "approved"
+        "7": "approved",
+        "8": "approved"
       },
       "motivos": {
         "7": "Se descuenta por propina"

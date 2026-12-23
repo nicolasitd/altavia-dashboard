@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-23T15:49:50.852Z",
+  "timestamp": "2026-12-23T15:56:54.265Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -708,7 +708,7 @@
       },
       "lineasDatos": {
         "0": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "Movilización",
           "tipo": "BL",
           "fecha": "17-11-2026",
           "cc": "AVSS-CMLP22",
@@ -717,7 +717,7 @@
           "monto": 12800
         },
         "1": {
-          "desc": "MantenciÃ³n Camioneta",
+          "desc": "Mantención Camioneta",
           "tipo": "BL",
           "fecha": "24-11-2026",
           "cc": "AVSS-CMLP22",
@@ -726,7 +726,7 @@
           "monto": 25000
         },
         "2": {
-          "desc": "MantenciÃ³n Camioneta",
+          "desc": "Mantención Camioneta",
           "tipo": "BL",
           "fecha": "24-11-2026",
           "cc": "AVSS-CMLP22",
@@ -735,7 +735,7 @@
           "monto": 15000
         },
         "3": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "Alimentación",
           "tipo": "BL",
           "fecha": "24-11-2026",
           "cc": "AVSS-CMLP22",
@@ -744,7 +744,7 @@
           "monto": 7980
         },
         "4": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "Movilización",
           "tipo": "BL",
           "fecha": "25-11-2026",
           "cc": "AVSS-CMLP22",
@@ -753,7 +753,7 @@
           "monto": 12152
         },
         "5": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "Movilización",
           "tipo": "BL",
           "fecha": "29-11-2026",
           "cc": "AVSS-LB24",
@@ -762,7 +762,7 @@
           "monto": 10600
         },
         "6": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "Alimentación",
           "tipo": "BL",
           "fecha": "03-12-2026",
           "cc": "AVSS-LB24",
@@ -771,7 +771,7 @@
           "monto": 4950
         },
         "7": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "Alimentación",
           "tipo": "BL",
           "fecha": "03-12-2026",
           "cc": "AVSS-LB24",
@@ -780,7 +780,7 @@
           "monto": 5709
         },
         "8": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "Alimentación",
           "tipo": "BL",
           "fecha": "03-12-2026",
           "cc": "AVSS-LB24",
@@ -789,7 +789,7 @@
           "monto": 9990
         },
         "9": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "Movilización",
           "tipo": "BL",
           "fecha": "14-12-2026",
           "cc": "AVSS-LB24",
@@ -798,7 +798,7 @@
           "monto": 8000
         },
         "10": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "Movilización",
           "tipo": "BL",
           "fecha": "14-12-2026",
           "cc": "AVSS-LB24",
@@ -807,7 +807,7 @@
           "monto": 8000
         },
         "11": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "Movilización",
           "tipo": "BL",
           "fecha": "14-12-2026",
           "cc": "AVSS-LB24",
@@ -816,7 +816,7 @@
           "monto": 50000
         },
         "12": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "Movilización",
           "tipo": "BL",
           "fecha": "17-12-2026",
           "cc": "AVSS-LB24",
@@ -825,7 +825,7 @@
           "monto": 25000
         },
         "13": {
-          "desc": "AlimentaciÃ³n",
+          "desc": "Alimentación",
           "tipo": "BL",
           "fecha": "21-12-2026",
           "cc": "AVSS-LB24",
@@ -834,7 +834,7 @@
           "monto": 5943
         },
         "14": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "Movilización",
           "tipo": "BL",
           "fecha": "21-12-2026",
           "cc": "AVSS-LB24",
@@ -843,7 +843,7 @@
           "monto": 26000
         },
         "15": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "Movilización",
           "tipo": "BL",
           "fecha": "21-12-2026",
           "cc": "AVSS-LB24",
@@ -852,7 +852,7 @@
           "monto": 22320
         },
         "16": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "Movilización",
           "tipo": "BL",
           "fecha": "22-12-2026",
           "cc": "AVSS-LB24",
@@ -861,7 +861,7 @@
           "monto": 22000
         },
         "17": {
-          "desc": "MovilizaciÃ³n",
+          "desc": "Movilización",
           "tipo": "BL",
           "fecha": "22-12-2026",
           "cc": "AVSS-LB24",
@@ -874,12 +874,12 @@
           "tipo": "FV",
           "fecha": "17-12-2026",
           "cc": "AVSS-LB24",
-          "prov": "â",
+          "prov": "—",
           "folio": "1223",
           "monto": 65000
         },
         "19": {
-          "desc": "MantenciÃ³n Camioneta",
+          "desc": "Mantención Camioneta",
           "tipo": "BL",
           "fecha": "17-12-2026",
           "cc": "AVSS-LB24",
@@ -906,7 +906,7 @@
           "monto": 9800
         },
         "22": {
-          "desc": "RevisiÃ³n TÃ©cnica",
+          "desc": "Revisión Técnica",
           "tipo": "BL",
           "fecha": "18-12-2026",
           "cc": "AVSS-LB24",
@@ -978,7 +978,7 @@
           "monto": 14570
         },
         "30": {
-          "desc": "RevisiÃ³n TÃ©cnica",
+          "desc": "Revisión Técnica",
           "tipo": "BL",
           "fecha": "21-12-2026",
           "cc": "AVSS-LB24",
@@ -1003,6 +1003,35 @@
           "prov": "Boletas Varias",
           "folio": "xxx",
           "monto": 3900
+        }
+      }
+    },
+    "AD_20261210": {
+      "codigo": "AD-20261210",
+      "xlsxName": "AD-20261210.xlsx",
+      "rendidor": "Asociación de Industriales de Antofagasta",
+      "fechaRend": "10-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 19980,
+      "montoAprobado": 19980,
+      "validado": true,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "parciales": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Servicios Informáticos",
+          "tipo": "FE",
+          "fecha": "09-12-2026",
+          "cc": "AVSS-GG",
+          "prov": "Universidad de Chile",
+          "folio": "1437172",
+          "monto": 19980
         }
       }
     }

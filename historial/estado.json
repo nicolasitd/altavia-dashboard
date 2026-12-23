@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-23T17:06:42.274Z",
+  "timestamp": "2026-12-23T17:07:02.308Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -2054,5 +2054,7 @@
       "total": 2296246
     }
   ],
-  "eliminadas_ids": []
+  "eliminadas_ids": [
+    "AD_20261212"
+  ]
 }

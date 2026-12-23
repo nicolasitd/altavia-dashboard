@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-23T15:37:14.842Z",
+  "timestamp": "2026-12-23T15:37:22.907Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -505,12 +505,12 @@
       "xlsxName": "LR-20261222.xlsx",
       "rendidor": "Luis Rojo",
       "fechaRend": "22-12-2026",
-      "fechaValid": "",
+      "fechaValid": "23-12-2026",
       "fechaPago": "",
       "monto": 108296,
       "montoAprobado": 108296,
-      "validado": false,
-      "autorizado": 0,
+      "validado": true,
+      "autorizado": 1,
       "enNomina": false,
       "lineas": {
         "0": "approved",

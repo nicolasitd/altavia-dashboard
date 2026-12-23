@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-23T16:07:14.031Z",
+  "timestamp": "2026-12-23T16:07:26.888Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1467,12 +1467,12 @@
       "xlsxName": "AD-20261212.xlsx",
       "rendidor": "Agnes Dekock",
       "fechaRend": "10-12-2026",
-      "fechaValid": "",
+      "fechaValid": "23-12-2026",
       "fechaPago": "",
       "monto": 10800,
       "montoAprobado": 10800,
       "validado": true,
-      "autorizado": 0,
+      "autorizado": 1,
       "enNomina": false,
       "lineas": {
         "0": "approved"
@@ -1488,6 +1488,35 @@
           "prov": "Boletas Varias",
           "folio": "xxx",
           "monto": 10800
+        }
+      }
+    },
+    "JO_20261222": {
+      "codigo": "JO-20261222",
+      "xlsxName": "JO-20261222.xlsx",
+      "rendidor": "Jhonny Osorio",
+      "fechaRend": "22-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 17591,
+      "montoAprobado": 17591,
+      "validado": false,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "parciales": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Servicios de Telefonía",
+          "tipo": "BL",
+          "fecha": "22-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 17591
         }
       }
     }

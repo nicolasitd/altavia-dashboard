@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-23T16:06:25.566Z",
+  "timestamp": "2026-12-23T16:07:14.031Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1009,12 +1009,12 @@
     "AD_20261210": {
       "codigo": "AD-20261210",
       "xlsxName": "AD-20261210.xlsx",
-      "rendidor": "Asociación de Industriales de Antofagasta",
+      "rendidor": "Agnes Dekock",
       "fechaRend": "10-12-2026",
       "fechaValid": "23-12-2026",
       "fechaPago": "",
       "monto": 19980,
-      "montoAprobado": 19980,
+      "montoAprobado": 10800,
       "validado": true,
       "autorizado": 1,
       "enNomina": false,
@@ -1025,13 +1025,13 @@
       "parciales": {},
       "lineasDatos": {
         "0": {
-          "desc": "Servicios Informáticos",
-          "tipo": "FE",
-          "fecha": "09-12-2026",
-          "cc": "AVSS-GG",
-          "prov": "Universidad de Chile",
-          "folio": "1437172",
-          "monto": 19980
+          "desc": "Certificados",
+          "tipo": "BL",
+          "fecha": "10-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 10800
         }
       }
     },
@@ -1459,6 +1459,35 @@
           "prov": "Anthropic",
           "folio": "QAUZQ2840007",
           "monto": 20760
+        }
+      }
+    },
+    "AD_20261212": {
+      "codigo": "AD-20261212",
+      "xlsxName": "AD-20261212.xlsx",
+      "rendidor": "Agnes Dekock",
+      "fechaRend": "10-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 10800,
+      "montoAprobado": 10800,
+      "validado": true,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "parciales": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Certificados",
+          "tipo": "BL",
+          "fecha": "10-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 10800
         }
       }
     }

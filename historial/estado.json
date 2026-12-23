@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-23T15:32:34.849Z",
+  "timestamp": "2026-12-23T15:32:49.587Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -23,12 +23,12 @@
       "xlsxName": "EV-20261221.xlsx",
       "rendidor": "Eric Vera",
       "fechaRend": "21-12-2026",
-      "fechaValid": "",
+      "fechaValid": "23-12-2026",
       "fechaPago": "",
       "monto": 416798,
       "montoAprobado": 416798,
-      "validado": false,
-      "autorizado": 0,
+      "validado": true,
+      "autorizado": 1,
       "enNomina": false,
       "lineas": {
         "0": "approved",

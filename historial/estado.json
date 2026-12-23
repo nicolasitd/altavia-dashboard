@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-23T17:06:33.278Z",
+  "timestamp": "2026-12-23T17:06:42.274Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1632,12 +1632,12 @@
       "xlsxName": "AD-20261215.xlsx",
       "rendidor": "Asociación de Industriales de Antofagasta",
       "fechaRend": "10-12-2026",
-      "fechaValid": "",
+      "fechaValid": "23-12-2026",
       "fechaPago": "",
       "monto": 19980,
       "montoAprobado": 19980,
-      "validado": false,
-      "autorizado": 0,
+      "validado": true,
+      "autorizado": 1,
       "enNomina": false,
       "lineas": {
         "0": "approved"

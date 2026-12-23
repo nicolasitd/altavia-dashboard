@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-23T16:05:35.036Z",
+  "timestamp": "2026-12-23T16:06:18.039Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1420,6 +1420,45 @@
           "prov": "Boletas Varias",
           "folio": "xxx",
           "monto": 28526
+        }
+      }
+    },
+    "RM_20261216": {
+      "codigo": "RM-20261216",
+      "xlsxName": "RM-20261216.xlsx",
+      "rendidor": "Raul Mundaca",
+      "fechaRend": "16-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 40380,
+      "montoAprobado": 40380,
+      "validado": false,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved",
+        "1": "approved"
+      },
+      "motivos": {},
+      "parciales": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Servicios Informáticos",
+          "tipo": "FE",
+          "fecha": "07-11-2026",
+          "cc": "AVSS-GG",
+          "prov": "Anthropic",
+          "folio": "QAUZQ2840006",
+          "monto": 19620
+        },
+        "1": {
+          "desc": "Servicios Informáticos",
+          "tipo": "FE",
+          "fecha": "07-12-2026",
+          "cc": "AVSS-GG",
+          "prov": "Anthropic",
+          "folio": "QAUZQ2840007",
+          "monto": 20760
         }
       }
     }

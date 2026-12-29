@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-29T22:56:18.051Z",
+  "timestamp": "2026-12-29T22:57:09.054Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -18,6 +18,89 @@
       "motivos": {},
       "parciales": {},
       "lineasDatos": {}
+    },
+    "AA_20261224": {
+      "codigo": "AA-20261224",
+      "xlsxName": "AA-20261224.xlsx",
+      "rendidor": "Alvaro Anders",
+      "fechaRend": "24-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 102323,
+      "montoAprobado": 38000,
+      "validado": false,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "parciales": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Encomiendas, fletes, correo",
+          "tipo": "FE",
+          "fecha": "14-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Latam Airlines Group S.A.",
+          "folio": "5186920",
+          "monto": 38000
+        },
+        "1": {
+          "desc": "Encomiendas, fletes, correo",
+          "tipo": "BL",
+          "fecha": "17-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 38000
+        },
+        "2": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "16-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "3": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "4": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "15-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "5": {
+          "desc": "Peajes",
+          "tipo": "BL",
+          "fecha": "16-12-2026",
+          "cc": "AVSS-Spence22",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 3350
+        },
+        "6": {
+          "desc": "Movilización",
+          "tipo": "BL",
+          "fecha": "25-11-2026",
+          "cc": "AVSS-Cen25",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 12923
+        }
+      }
     }
   },
   "nominas": [

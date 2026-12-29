@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-29T23:20:59.719Z",
+  "timestamp": "2026-12-29T23:21:22.287Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1120,6 +1120,44 @@
           "prov": "Boletas Varias",
           "folio": "xxx",
           "monto": 35904
+        }
+      }
+    },
+    "JPA_20261229": {
+      "codigo": "JPA-20261229",
+      "xlsxName": "JPA-20261229.xlsx",
+      "rendidor": "JUAN PABLO AUAD",
+      "fechaRend": "29-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 65980,
+      "montoAprobado": 32990,
+      "validado": false,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "parciales": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Artículos de Oficina",
+          "tipo": "BL",
+          "fecha": "29-12-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 32990
+        },
+        "1": {
+          "desc": "Artículos de Oficina",
+          "tipo": "BL",
+          "fecha": "29-12-2026",
+          "cc": "AVSS-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 32990
         }
       }
     }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-29T23:35:44.279Z",
+  "timestamp": "2026-12-29T23:35:51.733Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1493,12 +1493,12 @@
       "xlsxName": "TG-20261228.xlsx",
       "rendidor": "TOMAS GRAELL",
       "fechaRend": "28-12-2026",
-      "fechaValid": "",
+      "fechaValid": "29-12-2026",
       "fechaPago": "",
       "monto": 360000,
       "montoAprobado": 360000,
-      "validado": false,
-      "autorizado": 0,
+      "validado": true,
+      "autorizado": 1,
       "enNomina": false,
       "lineas": {
         "0": "approved",

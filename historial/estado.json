@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-29T23:25:47.004Z",
+  "timestamp": "2026-12-29T23:26:11.936Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1427,6 +1427,35 @@
           "prov": "Hydrocar Chile S.A.",
           "folio": "102669",
           "monto": 45377
+        }
+      }
+    },
+    "JO_20261229": {
+      "codigo": "JO-20261229",
+      "xlsxName": "JO-20261229.xlsx",
+      "rendidor": "Jhonny Osorio",
+      "fechaRend": "29-12-2026",
+      "fechaValid": "29-12-2026",
+      "fechaPago": "",
+      "monto": 12482,
+      "montoAprobado": 12482,
+      "validado": true,
+      "autorizado": 1,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "parciales": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Desarrollo e Innovación",
+          "tipo": "BL",
+          "fecha": "29-12-2026",
+          "cc": "AVIng-GG",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 12482
         }
       }
     }

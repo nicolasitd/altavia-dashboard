@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-29T23:27:49.920Z",
+  "timestamp": "2026-12-29T23:35:34.279Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1464,12 +1464,12 @@
       "xlsxName": "TG-P-20261228.xlsx",
       "rendidor": "TOMAS GRAELL",
       "fechaRend": "28-12-2026",
-      "fechaValid": "",
+      "fechaValid": "29-12-2026",
       "fechaPago": "",
       "monto": 3149961,
       "montoAprobado": 3149961,
       "validado": true,
-      "autorizado": 0,
+      "autorizado": 1,
       "enNomina": false,
       "lineas": {
         "0": "approved"
@@ -1485,6 +1485,44 @@
           "prov": "78936330-7",
           "folio": "1364225",
           "monto": 3149961
+        }
+      }
+    },
+    "TG_20261228": {
+      "codigo": "TG-20261228",
+      "xlsxName": "TG-20261228.xlsx",
+      "rendidor": "TOMAS GRAELL",
+      "fechaRend": "28-12-2026",
+      "fechaValid": "",
+      "fechaPago": "",
+      "monto": 360000,
+      "montoAprobado": 290000,
+      "validado": false,
+      "autorizado": 0,
+      "enNomina": false,
+      "lineas": {
+        "0": "approved"
+      },
+      "motivos": {},
+      "parciales": {},
+      "lineasDatos": {
+        "0": {
+          "desc": "Gastos Notariales BH",
+          "tipo": "BL",
+          "fecha": "28-12-2026",
+          "cc": "AV3S-Gcomer",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 290000
+        },
+        "1": {
+          "desc": "Gastos Notariales",
+          "tipo": "BL",
+          "fecha": "28-12-2026",
+          "cc": "AV3S-Gcomer",
+          "prov": "Boletas Varias",
+          "folio": "xxx",
+          "monto": 70000
         }
       }
     }

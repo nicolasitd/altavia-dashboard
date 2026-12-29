@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-29T23:20:56.283Z",
+  "timestamp": "2026-12-29T23:20:59.719Z",
   "rendiciones": {
     "IR_20260903": {
       "codigo": "IR-20260903",
@@ -1069,12 +1069,12 @@
       "xlsxName": "JC-20261229.xlsx",
       "rendidor": "Jose Carreño",
       "fechaRend": "29-12-2026",
-      "fechaValid": "",
+      "fechaValid": "29-12-2026",
       "fechaPago": "",
       "monto": 189525,
       "montoAprobado": 189525,
-      "validado": false,
-      "autorizado": 0,
+      "validado": true,
+      "autorizado": 1,
       "enNomina": false,
       "lineas": {
         "0": "approved",
